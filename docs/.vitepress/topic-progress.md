@@ -37,7 +37,9 @@
 | 中间件/RocketMQ | ⑥ 性能调优 | rocketmq-tuning.md | 手动 |
 | 中间件/RocketMQ | ⑦ 巡检预防 | rocketmq-inspection.md | 手动 |
 | 中间件/TongWeb | ① 集群部署 | tongweb-cluster.md | 手动 2026-12-02 |
+| 中间件/TongWeb | ③ 日常操作 | tongweb-daily-ops.md | 自动 2026-12-02 |
 | 中间件/TongLink/Q | ① 集群部署 | tonglinkq-cluster.md | 手动 2026-12-02 |
+| 中间件/TongLink/Q | ② 业务对接 | tonglinkq-business.md | 自动 2026-12-02 |
 
 ## 待覆盖（优先级从高到低）
 
@@ -47,8 +49,8 @@
 - **Linux**：✅ 已充分覆盖（10 篇运维实战笔记整理 + 系统恢复），② 业务对接对操作系统不适用可跳过。自动化暂不为 Linux 新增重复主题，如要深化可聚焦特定版本（如 systemd 深入、cgroup/v2、eBPF 诊断）
 - **Kubernetes**：② 业务对接、⑤ 故障处理、⑥ 性能调优、⑦ 巡检预防
 - **Docker**：② 业务对接（可跳过）、④ 监控告警、⑥ 性能调优、⑦ 巡检预防
-- **中间件/TongWeb**：② 业务对接、③ 日常操作、④ 监控告警、⑤ 故障处理、⑥ 性能调优、⑦ 巡检预防（① 已完成；Commandstool 脚本化部署、JMX/REST/SNMP 监控、线程池调优是重点）
-- **中间件/TongLink/Q**：② 业务对接（JMS 接入、QCU 命名）、③ 日常操作、④ 监控告警、⑤ 故障处理、⑥ 性能调优、⑦ 巡检预防（① 标准版已完成；Q-D / Q-CN 分布式版部署可另开专题）
+- **中间件/TongWeb**：② 业务对接、④ 监控告警、⑤ 故障处理、⑥ 性能调优、⑦ 巡检预防（①③ 已完成；JMX/REST/SNMP 监控、线程池调优是重点）
+- **中间件/TongLink/Q**：③ 日常操作、④ 监控告警、⑤ 故障处理、⑥ 性能调优、⑦ 巡检预防（①标准版、②业务对接已完成；Q-D / Q-CN 分布式版部署可另开专题）
 - **中间件**：可引入 Kafka / Redis / MySQL 等新技术栈，按 7 阶段展开
 
 ## 更新日志
@@ -58,3 +60,4 @@
 | 2026-12-02 | k8s-alerting.md、docker-troubleshooting.md | 首次自动执行手动模拟 |
 | 2026-12-02 | tongweb-cluster.md、tonglinkq-cluster.md | 手动新增两个国产中间件产品的部署实战，其余生命周期阶段交由每日自动化补齐 |
 | 2026-12-02 | Linux 运维实战系列 10 篇 | 整理用户 101 篇工作笔记按主题合并，专业审视并修正大量技术错误（tcp_tw_recycle 过时参数、Shell 语法错误、GitLab 备份要点等），Linux 分类改为嵌套分组 |
+| 2026-12-02 | tongweb-daily-ops.md、tonglinkq-business.md | 自动化选题：TongWeb ③ 日常操作（Commandstool 脚本化部署/启停/滚动发布/巡检），TongLink/Q ② 业务对接（JMS 接入/命名规范/消息模型/可靠性）。补全国产中间件缺失阶段 |

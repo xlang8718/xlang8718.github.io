@@ -64,13 +64,15 @@ const sidebar = [
       {
         text: 'TongWeb',
         items: [
-          { text: '① 集群部署实战', link: '/tongweb-cluster' }
+          { text: '① 集群部署实战', link: '/tongweb-cluster' },
+          { text: '③ 日常操作速查', link: '/tongweb-daily-ops' }
         ]
       },
       {
         text: 'TongLink/Q',
         items: [
-          { text: '① 集群部署实战', link: '/tonglinkq-cluster' }
+          { text: '① 集群部署实战', link: '/tonglinkq-cluster' },
+          { text: '② 业务对接规范', link: '/tonglinkq-business' }
         ]
       }
     ]
