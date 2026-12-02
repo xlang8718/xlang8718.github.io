@@ -20,8 +20,7 @@ node_modules
 *.iws
 
 # VitePress
+.workbuddy
 docs/.vitepress/dist
 docs/.vitepress/cache
 
-# WorkBuddy 工作数据
-.workbuddy
