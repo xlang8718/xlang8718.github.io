@@ -25,7 +25,8 @@
 
 你可以通过以下方式访问我们的知识站点：
 
-- **在线访问**：[https://xlang8718.github.io/](https://xlang8718.github.io/)
+- **在线访问**：[https://devops.yunmax.cn](https://devops.yunmax.cn)（自定义域名）
+- **GitHub Pages**：[https://xlang8718.github.io/](https://xlang8718.github.io/)
 - **本地构建**：
   ```bash
   git clone https://github.com/xlang8718/xlang8718.github.io.git

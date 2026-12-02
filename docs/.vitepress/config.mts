@@ -24,14 +24,26 @@ const sidebar = [
   {
     text: 'Kubernetes',
     items: [
-      { text: 'Kubectl 日常命令', link: '/kubctl-command' },
+      { text: 'Kubectl 日常命令', link: '/kubectl-command' },
       { text: 'K8s 存储 (PV/PVC/SC)', link: '/k8s-storage' }
     ]
   },
   {
     text: '中间件',
     items: [
-      { text: 'RocketMQ 3主3从集群部署', link: '/rocketmq-cluster' }
+      {
+        text: 'RocketMQ',
+        items: [
+          { text: '运维体系总览', link: '/rocketmq-overview' },
+          { text: '3主3从集群部署', link: '/rocketmq-cluster' },
+          { text: '① 业务对接规范', link: '/rocketmq-business' },
+          { text: '② 日常操作速查', link: '/rocketmq-daily-ops' },
+          { text: '③ 监控告警建设', link: '/rocketmq-alerting' },
+          { text: '④ 故障处理手册', link: '/rocketmq-troubleshooting' },
+          { text: '⑤ 性能调优指南', link: '/rocketmq-tuning' },
+          { text: '⑥ 巡检工作清单', link: '/rocketmq-inspection' }
+        ]
+      }
     ]
   }
 ]

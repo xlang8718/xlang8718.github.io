@@ -52,18 +52,13 @@ jobs:
       - name: Build with VitePress
         run: npm run docs:build # 或 pnpm docs:build / yarn docs:build / bun run docs:build
 
-      - name: Upload artifact
-        uses: actions/upload-pages-artifact@v3
-        with:
-          path: docs/.vitepress/dist
-
       - name: gh-pages README.md and CNAME
         working-directory: docs/.vitepress/dist
         run: |
           echo "devops.yunmax.cn" > CNAME
           cat << "EOF" > README.md
-          在线访问: https//:xlang8718.github.io
-          ```
+          在线访问: https://devops.yunmax.cn
+          GitHub Pages: https://xlang8718.github.io
           EOF
 
       - name: Deploy

@@ -22,3 +22,6 @@ node_modules
 # VitePress
 docs/.vitepress/dist
 docs/.vitepress/cache
+
+# WorkBuddy 工作数据
+.workbuddy
