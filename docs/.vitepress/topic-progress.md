@@ -16,6 +16,16 @@
 | Docker | ③ 日常操作 | docker-ops.md | 手动 |
 | Docker | ⑤ 故障处理 | docker-troubleshooting.md | 自动 2026-12-02 |
 | Linux | ⑤ 故障处理 | linux-recovery.md | 手动 |
+| Linux | ③ 日常操作/命令 | linux-command-quickref.md | 手动 2026-12-02 |
+| Linux | ③ 日常操作/Shell | shell-programming.md | 手动 2026-12-02 |
+| Linux | ① 环境初始化 | linux-init-setup.md | 手动 2026-12-02 |
+| Linux | ①/⑤ 存储与修复 | linux-storage-fs.md | 手动 2026-12-02 |
+| Linux | ④ 网络/防火墙 | linux-network-firewall.md | 手动 2026-12-02 |
+| Linux | ① 服务部署 | linux-service-deploy.md | 手动 2026-12-02 |
+| Linux | ③ 包管理/RPM | linux-package-rpm.md | 手动 2026-12-02 |
+| Linux | ①/⑤ 启动/内核/恢复 | linux-boot-kernel.md | 手动 2026-12-02 |
+| Linux | ⑥ 调优/⑨ 巡检 | linux-tuning-monitor.md | 手动 2026-12-02 |
+| Linux | ① openEuler/硬件 | linux-openeuler-hardware.md | 手动 2026-12-02 |
 | Kubernetes | ① 集群部署 | k8s-storage.md | 手动 |
 | Kubernetes | ③ 日常操作 | kubectl-command.md | 手动 |
 | Kubernetes | ④ 监控告警 | k8s-alerting.md | 自动 2026-12-02 |
@@ -34,7 +44,7 @@
 优先补齐各技术栈缺失的生命周期阶段：
 
 - **Network**：③ 日常操作、④ 监控告警、⑤ 故障处理、⑥ 性能调优、⑦ 巡检预防（② 业务对接对网络不适用，可跳过）
-- **Linux**：① 集群部署（环境初始化）、② 业务对接（可跳过）、③ 日常操作、④ 监控告警、⑥ 性能调优、⑦ 巡检预防
+- **Linux**：✅ 已充分覆盖（10 篇运维实战笔记整理 + 系统恢复），② 业务对接对操作系统不适用可跳过。自动化暂不为 Linux 新增重复主题，如要深化可聚焦特定版本（如 systemd 深入、cgroup/v2、eBPF 诊断）
 - **Kubernetes**：② 业务对接、⑤ 故障处理、⑥ 性能调优、⑦ 巡检预防
 - **Docker**：② 业务对接（可跳过）、④ 监控告警、⑥ 性能调优、⑦ 巡检预防
 - **中间件/TongWeb**：② 业务对接、③ 日常操作、④ 监控告警、⑤ 故障处理、⑥ 性能调优、⑦ 巡检预防（① 已完成；Commandstool 脚本化部署、JMX/REST/SNMP 监控、线程池调优是重点）
@@ -47,3 +57,4 @@
 | :--- | :--- | :--- |
 | 2026-12-02 | k8s-alerting.md、docker-troubleshooting.md | 首次自动执行手动模拟 |
 | 2026-12-02 | tongweb-cluster.md、tonglinkq-cluster.md | 手动新增两个国产中间件产品的部署实战，其余生命周期阶段交由每日自动化补齐 |
+| 2026-12-02 | Linux 运维实战系列 10 篇 | 整理用户 101 篇工作笔记按主题合并，专业审视并修正大量技术错误（tcp_tw_recycle 过时参数、Shell 语法错误、GitLab 备份要点等），Linux 分类改为嵌套分组 |

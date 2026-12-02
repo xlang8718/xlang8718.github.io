@@ -19,7 +19,22 @@ const sidebar = [
   {
     text: 'Linux',
     items: [
-      { text: 'Linux 系统恢复', link: '/linux-recovery' }
+      {
+        text: 'Linux 运维实战',
+        items: [
+          { text: '① 常用命令速查与文本三剑客', link: '/linux-command-quickref' },
+          { text: '② Shell 编程从入门到实战', link: '/shell-programming' },
+          { text: '③ 系统初始化与基础配置', link: '/linux-init-setup' },
+          { text: '④ 磁盘管理与文件系统修复', link: '/linux-storage-fs' },
+          { text: '⑤ 网络管理与防火墙配置', link: '/linux-network-firewall' },
+          { text: '⑥ 服务部署与运维工具', link: '/linux-service-deploy' },
+          { text: '⑦ 软件包管理与 RPM 制作', link: '/linux-package-rpm' },
+          { text: '⑧ 系统启动、内核与故障恢复', link: '/linux-boot-kernel' },
+          { text: '⑨ 性能调优、压测与巡检', link: '/linux-tuning-monitor' },
+          { text: '⑩ openEuler 与硬件管理', link: '/linux-openeuler-hardware' },
+          { text: '附：误删 /usr 目录恢复', link: '/linux-recovery' }
+        ]
+      }
     ]
   },
   {
