@@ -26,6 +26,8 @@
 | 中间件/RocketMQ | ⑤ 故障处理 | rocketmq-troubleshooting.md | 手动 |
 | 中间件/RocketMQ | ⑥ 性能调优 | rocketmq-tuning.md | 手动 |
 | 中间件/RocketMQ | ⑦ 巡检预防 | rocketmq-inspection.md | 手动 |
+| 中间件/TongWeb | ① 集群部署 | tongweb-cluster.md | 手动 2026-12-02 |
+| 中间件/TongLink/Q | ① 集群部署 | tonglinkq-cluster.md | 手动 2026-12-02 |
 
 ## 待覆盖（优先级从高到低）
 
@@ -35,6 +37,8 @@
 - **Linux**：① 集群部署（环境初始化）、② 业务对接（可跳过）、③ 日常操作、④ 监控告警、⑥ 性能调优、⑦ 巡检预防
 - **Kubernetes**：② 业务对接、⑤ 故障处理、⑥ 性能调优、⑦ 巡检预防
 - **Docker**：② 业务对接（可跳过）、④ 监控告警、⑥ 性能调优、⑦ 巡检预防
+- **中间件/TongWeb**：② 业务对接、③ 日常操作、④ 监控告警、⑤ 故障处理、⑥ 性能调优、⑦ 巡检预防（① 已完成；Commandstool 脚本化部署、JMX/REST/SNMP 监控、线程池调优是重点）
+- **中间件/TongLink/Q**：② 业务对接（JMS 接入、QCU 命名）、③ 日常操作、④ 监控告警、⑤ 故障处理、⑥ 性能调优、⑦ 巡检预防（① 标准版已完成；Q-D / Q-CN 分布式版部署可另开专题）
 - **中间件**：可引入 Kafka / Redis / MySQL 等新技术栈，按 7 阶段展开
 
 ## 更新日志
@@ -42,3 +46,4 @@
 | 日期 | 文章 | 备注 |
 | :--- | :--- | :--- |
 | 2026-12-02 | k8s-alerting.md、docker-troubleshooting.md | 首次自动执行手动模拟 |
+| 2026-12-02 | tongweb-cluster.md、tonglinkq-cluster.md | 手动新增两个国产中间件产品的部署实战，其余生命周期阶段交由每日自动化补齐 |

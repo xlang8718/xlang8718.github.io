@@ -45,6 +45,18 @@ const sidebar = [
           { text: '⑥ 性能调优指南', link: '/rocketmq-tuning' },
           { text: '⑦ 巡检工作清单', link: '/rocketmq-inspection' }
         ]
+      },
+      {
+        text: 'TongWeb',
+        items: [
+          { text: '① 集群部署实战', link: '/tongweb-cluster' }
+        ]
+      },
+      {
+        text: 'TongLink/Q',
+        items: [
+          { text: '① 集群部署实战', link: '/tonglinkq-cluster' }
+        ]
       }
     ]
   }
