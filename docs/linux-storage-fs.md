@@ -447,4 +447,4 @@ gcc 内定目录：`/usr/include`、`/usr/local/include` 及 gcc 版本目录（
 7. **chattr +i 锁 resolv.conf 的连带风险**：与第 ③ 篇同理，锁定 DNS 文件会阻断自动更新，已提示谨慎使用。
 8. **笔误修正**：`dh -TH` → `df -TH`；ramfs 一节补充"写入超内存文件会卡死系统"的风险提示；initramfs 长文压缩为一分钟原理 + 实用命令（`lsinitrd` / `dracut -f`）。
 
-隐私处理：主机名（xs-zhyl-*、blog 等）、真实 IP 与 UUID 均已替换为占位示例；外链图片与失效引用已移除。
+隐私处理：笔记中的真实主机名、IP 与 UUID 均已替换为占位示例；外链图片与失效引用已移除。

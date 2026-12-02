@@ -447,4 +447,4 @@ start_process() {
 6. **`IFS="\n"` 的误解**：纠正其与 `IFS=$'\n'` 等价的错误说法，只有 `$'\n'` 才是真换行符；`echo $i` 需加引号避免 tab 折叠。
 7. **`cat << -EOF` 写法**：修正为 `cat <<-EOF`（`<<` 与 `-EOF` 间不能有空格）。
 8. **expect 脚本未传参**：原脚本末尾无参调用导致密码为空，补充 `no_password_login '<your-password>'` 传参说明；`base64 -i` 非标准选项一并修正。
-9. **隐私脱敏**：免密 SSH 中的真实 IP（192.168.123.x）改为 `192.168.1.x`，用户名/密码改为 `<your-user>` / `<your-password>` 占位；`kill -0` 空 PID 边界一并加固。
+9. **隐私脱敏**：免密 SSH 中的真实 IP 已统一改为文档示例地址 `192.168.1.x`，用户名/密码改为 `<your-user>` / `<your-password>` 占位；`kill -0` 空 PID 边界一并加固。

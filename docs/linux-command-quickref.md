@@ -362,7 +362,7 @@ nc -k -l 4321
 http PUT pie.dev/put X-API-Token:123 name=John
 ```
 
-> ⚠️ `ssh -p80 host` 或 `curl` 返回 `Connection refused` 说明端口未监听；返回超时多为防火墙拦截。`curl -I` 对非 HTTP 服务（如 2181/zookeeper）无意义，改用 `nc -vz` 或 `/dev/tcp`。笔记中 `curl -I 188.x.x.x:2181` 属于此类误用，IP 已脱敏。
+> ⚠️ `ssh -p80 host` 或 `curl` 返回 `Connection refused` 说明端口未监听；返回超时多为防火墙拦截。`curl -I` 对非 HTTP 服务（如 2181/zookeeper）无意义，改用 `nc -vz` 或 `/dev/tcp`。笔记中存在对 2181 端口误用 `curl -I` 的情况（原始 IP 已脱敏），此处仅保留正确用法。
 
 ### 8.2 pssh 批量运维与下载
 
@@ -447,4 +447,4 @@ if (( a < 5 )); then ...; fi                 # 纯数值比较
 5. **`xargs -i` 废弃**：改用 `-I {}`；补充 `-print0 | xargs -0` 应对空格文件名。
 6. **`base64 -i`**：非标准选项，改为标准 `base64`/`base64 -d`；并强调 base64 是编码不是加密。
 7. **`free` 内存误读**：指出应看 `available` 列而非 `free`，避免误判内存不足。
-8. **隐私脱敏**：真实内网 IP（如 `10.10.x.x`、`188.x.x.x`）统一替换为 `192.168.1.10`；用户名、口令、SSH 信息改为 `<your-user>` / `<password>` 占位。
+8. **隐私脱敏**：笔记中的真实内网/公网 IP 段已统一替换为文档示例地址 `192.168.1.10` / `192.0.2.x`；用户名、口令、SSH 信息改为 `<your-user>` / `<password>` 占位。
