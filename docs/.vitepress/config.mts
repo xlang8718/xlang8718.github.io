@@ -34,8 +34,8 @@ const sidebar = [
       {
         text: 'RocketMQ',
         items: [
-          { text: '运维体系总览', link: '/rocketmq-overview' },
-          { text: '① 3主3从集群部署', link: '/rocketmq-cluster' },
+          { text: 'RocketMQ运维总览', link: '/rocketmq-overview' },
+          { text: '① 集群部署3A3S', link: '/rocketmq-cluster' },
           { text: '② 业务对接规范', link: '/rocketmq-business' },
           { text: '③ 日常操作速查', link: '/rocketmq-daily-ops' },
           { text: '④ 监控告警建设', link: '/rocketmq-alerting' },
