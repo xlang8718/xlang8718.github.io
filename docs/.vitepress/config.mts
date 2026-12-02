@@ -12,7 +12,8 @@ const sidebar = [
     text: 'Docker',
     items: [
       { text: 'Docker 运维命令', link: '/docker-ops' },
-      { text: 'Docker 镜像加速', link: '/docker-mirror' }
+      { text: 'Docker 镜像加速', link: '/docker-mirror' },
+      { text: 'Docker 故障处理手册', link: '/docker-troubleshooting' }
     ]
   },
   {
@@ -25,7 +26,8 @@ const sidebar = [
     text: 'Kubernetes',
     items: [
       { text: 'Kubectl 日常命令', link: '/kubectl-command' },
-      { text: 'K8s 存储 (PV/PVC/SC)', link: '/k8s-storage' }
+      { text: 'K8s 存储 (PV/PVC/SC)', link: '/k8s-storage' },
+      { text: 'K8s 监控告警建设', link: '/k8s-alerting' }
     ]
   },
   {
