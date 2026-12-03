@@ -42,7 +42,8 @@ const sidebar = [
     items: [
       { text: 'Kubectl 日常命令', link: '/kubectl-command' },
       { text: 'K8s 存储 (PV/PVC/SC)', link: '/k8s-storage' },
-      { text: 'K8s 监控告警建设', link: '/k8s-alerting' }
+      { text: 'K8s 监控告警建设', link: '/k8s-alerting' },
+      { text: 'K8s 故障处理手册', link: '/k8s-troubleshooting' }
     ]
   },
   {
@@ -65,7 +66,8 @@ const sidebar = [
         text: 'TongWeb',
         items: [
           { text: '① 集群部署实战', link: '/tongweb-cluster' },
-          { text: '③ 日常操作速查', link: '/tongweb-daily-ops' }
+          { text: '③ 日常操作速查', link: '/tongweb-daily-ops' },
+          { text: '④ 监控告警建设', link: '/tongweb-alerting' }
         ]
       },
       {
