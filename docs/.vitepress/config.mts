@@ -67,14 +67,16 @@ const sidebar = [
         items: [
           { text: '① 集群部署实战', link: '/tongweb-cluster' },
           { text: '③ 日常操作速查', link: '/tongweb-daily-ops' },
-          { text: '④ 监控告警建设', link: '/tongweb-alerting' }
+          { text: '④ 监控告警建设', link: '/tongweb-alerting' },
+          { text: '⑥ 性能调优指南', link: '/tongweb-tuning' }
         ]
       },
       {
         text: 'TongLink/Q',
         items: [
           { text: '① 集群部署实战', link: '/tonglinkq-cluster' },
-          { text: '② 业务对接规范', link: '/tonglinkq-business' }
+          { text: '② 业务对接规范', link: '/tonglinkq-business' },
+          { text: '④ 监控告警建设', link: '/tonglinkq-alerting' }
         ]
       }
     ]
