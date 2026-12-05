@@ -41,9 +41,11 @@
 | 中间件/TongWeb | ③ 日常操作 | tongweb-daily-ops.md | 自动 2026-12-02 |
 | 中间件/TongWeb | ④ 监控告警 | tongweb-alerting.md | 自动 2026-12-03 |
 | 中间件/TongWeb | ⑥ 性能调优 | tongweb-tuning.md | 自动 2026-12-04 |
+| 中间件/TongWeb | ⑤ 故障处理 | tongweb-troubleshooting.md | 自动 2026-12-05 |
 | 中间件/TongLink/Q | ① 集群部署 | tonglinkq-cluster.md | 手动 2026-12-02 |
 | 中间件/TongLink/Q | ② 业务对接 | tonglinkq-business.md | 自动 2026-12-02 |
 | 中间件/TongLink/Q | ④ 监控告警 | tonglinkq-alerting.md | 自动 2026-12-04 |
+| 中间件/TongLink/Q | ③ 日常操作 | tonglinkq-daily-ops.md | 自动 2026-12-05 |
 
 ## 待覆盖（优先级从高到低）
 
@@ -53,8 +55,8 @@
 - **Linux**：✅ 已充分覆盖（10 篇运维实战笔记整理 + 系统恢复），② 业务对接对操作系统不适用可跳过。自动化暂不为 Linux 新增重复主题，如要深化可聚焦特定版本（如 systemd 深入、cgroup/v2、eBPF 诊断）
 - **Kubernetes**：② 业务对接、⑥ 性能调优、⑦ 巡检预防（①③④⑤ 已完成）
 - **Docker**：② 业务对接（可跳过）、④ 监控告警、⑥ 性能调优、⑦ 巡检预防
-- **中间件/TongWeb**：② 业务对接、⑤ 故障处理、⑦ 巡检预防（①③④⑥ 已完成；⑤ 故障处理、⑦ 巡检为主要缺口）
-- **中间件/TongLink/Q**：③ 日常操作、⑤ 故障处理、⑥ 性能调优、⑦ 巡检预防（①标准版、②业务对接、④监控告警已完成；Q-D / Q-CN 分布式版部署可另开专题）
+- **中间件/TongWeb**：② 业务对接、⑦ 巡检预防（①③④⑤⑥ 已完成；⑦ 巡检为主要缺口）
+- **中间件/TongLink/Q**：⑤ 故障处理、⑥ 性能调优、⑦ 巡检预防（①②③④已完成；Q-D / Q-CN 分布式版部署可另开专题）
 - **中间件**：可引入 Kafka / Redis / MySQL 等新技术栈，按 7 阶段展开
 
 ## 更新日志
@@ -67,3 +69,4 @@
 | 2026-12-02 | tongweb-daily-ops.md、tonglinkq-business.md | 自动化选题：TongWeb ③ 日常操作（Commandstool 脚本化部署/启停/滚动发布/巡检），TongLink/Q ② 业务对接（JMS 接入/命名规范/消息模型/可靠性）。补全国产中间件缺失阶段 |
 | 2026-12-03 | tongweb-alerting.md、k8s-troubleshooting.md | 自动化选题：TongWeb ④ 监控告警（四层指标/JMX Exporter+Prometheus/命令行诊断/日志/分级告警/Grafana），K8s ⑤ 故障处理（状态速查表+Pod/调度/网络/存储/节点/控制面高频故障+排障命令表）。涉敏审核通过 |
 | 2026-12-04 | tongweb-tuning.md、tonglinkq-alerting.md | 自动化选题：TongWeb ⑥ 性能调优（四层模型/JVM+GC/线程池 Little's Law/连接器/JDBC 连接池/压测闭环），TongLink/Q ④ 监控告警（队列深度头号告警/tlqstat+监控中心+JMX Exporter/分级规则/Grafana）。补齐国产中间件缺失阶段 |
+| 2026-12-05 | tongweb-troubleshooting.md、tonglinkq-daily-ops.md | 自动化选题：TongWeb ⑤ 故障处理（四步排障路径/启动失败/控制台不可达/日志定位/JVM 线程与 OOM/连接池耗尽/集群失联/处置模板），TongLink/Q ③ 日常操作（启停与 systemd 托管/tlqstat+tlqremote 状态查看/队列与消息管理/日志维护/备份变更/速查表）。涉敏审核通过 |
