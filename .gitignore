@@ -1,0 +1,26 @@
+node_modules
+
+.DS_Store
+.cache
+.vscode
+.idea
+.snap
+.env
+
+*.bak
+*.tem
+*.temp
+#.swp
+*.*~
+~*.*
+
+# IDEA
+*.iml
+*.ipr
+*.iws
+
+# VitePress
+.workbuddy
+docs/.vitepress/dist
+docs/.vitepress/cache
+
