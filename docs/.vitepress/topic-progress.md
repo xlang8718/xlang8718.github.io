@@ -101,6 +101,8 @@
 | 中间件/Kafka | ⑤ 故障处理 | kafka-troubleshooting.md | 新栈 2026-12-07 |
 | 中间件/Kafka | ⑥ 性能调优 | kafka-tuning.md | 新栈 2026-12-07 |
 | 中间件/Kafka | ⑦ 巡检预防 | kafka-inspection.md | 新栈 2026-12-07 |
+| 中间件/Elasticsearch | ① 集群部署 | elasticsearch-cluster.md | 新栈 2026-12-09 |
+| 中间件/Elasticsearch | ② 业务对接 | elasticsearch-business.md | 新栈 2026-12-09 |
 | 数据库/Redis | ① 集群部署 | redis-cluster.md | 新栈 2026-12-07 |
 | 数据库/Redis | ② 业务对接 | redis-business.md | 新栈 2026-12-07 |
 | 数据库/Redis | ③ 日常操作 | redis-daily-ops.md | 新栈 2026-12-07 |
@@ -203,7 +205,7 @@
 | **中间件/TongWeb** | ✅ ①~⑦ 全部完成（② 业务对接 2026-12-07 补遗，纠正旧「不适用可跳过」误判） |
 | **中间件/TongLink/Q** | ✅ ①~⑦ 全部完成 |
 | **中间件/Kafka** | ✅ ①~⑦ 全部完成（新栈 2026-12-07，KRaft 4.x 为主干） |
-| **中间件/Elasticsearch** | 🆕 **已纳入每日 23:00 更新任务**（2026-12-07 用户指令「中间件后面每日更新任务里面增加 Elasticsearch」）：作为中间件第 5 个技术栈，按同分类 ①~⑦ 生命周期从 ① 集群部署开始逐日生成；文件前缀 `elasticsearch-*.md`，生成时同步在 config.mts 中间件分类下新增 Elasticsearch 分组并沿用 ①~⑦ 标题样式。**当前尚无文章，属明确的待生成队列**；每次运行先读本状态表确认已写到第几阶段，不跳阶段、不重复 |
+| **中间件/Elasticsearch** | 🆕 已纳入每日 23:00 更新任务（2026-12-07 用户指令）：作为中间件第 5 个技术栈，按同分类 ①~⑦ 生命周期从 ① 集群部署开始逐日生成；文件前缀 `elasticsearch-*.md`，config.mts 中间件分类下已新增 Elasticsearch 分组并沿用 ①~⑦ 标题样式。**进度：① 集群部署、② 业务对接已完成（2026-12-09），下次从 ③ 日常操作继续**；不跳阶段、不重复 |
 | **数据库/MySQL** | ✅ ①~⑦ + **5 篇故障专项**（MDL 连锁阻塞 / 隐式转换索引失效 / 主从静默漂移 / 连接数打满与 admin 管理端口 / RR 间隙锁与死锁）全部完成；由「中间件」拆出为独立顶层「数据库」分类 |
 | **数据库/Redis** | ✅ ①~⑦ + **5 篇故障专项**（fork+COW+THP / 大 Key 阻塞 / Sentinel 脑裂 / 复制积压与全量同步风暴 / 热 Key 打爆单分片）全部完成；由「中间件」归入「数据库」，与 MySQL 并列 |
 | **数据库/达梦 DM8** | ✅ ①~⑦ + **3 篇故障专项**（归档 INVALID 与备库恢复 / Takeover Force 组分裂 / DMDSC 共享存储抖动）全部完成（2026-12-07 五次扩展新栈、八次扩展补专项）；依据达梦在线服务平台官方手册 |
@@ -227,6 +229,7 @@
 
 | 日期 | 文章 | 备注 |
 | :--- | :--- | :--- |
+| 2026-12-09 | elasticsearch-cluster.md、elasticsearch-business.md（Elasticsearch 新栈 ① ②） | 每日自动任务：Elasticsearch 按中间件 ①~⑦ 生命周期从 ① 开始逐日生成。写作前查证 elastic.co 官方《Self-managed Elasticsearch installation》《Important Elasticsearch settings》《Node settings》《Discovery and cluster formation settings》《General index settings》《Bulk API》《Index lifecycle management》《Get a compact cluster health summary》文档，核实 node.roles 角色清单与必需角色、quorum 与奇数 master、bootstrap check 开发/生产模式差异、`discovery.seed_hosts` 与 `cluster.initial_master_nodes` 的引导后移除规则、堆默认自动 sizing、数据目录三条禁令、`index.number_of_shards` 创建时固定与 `number_of_replicas` 默认 1、bulk NDJSON 与 `refresh=wait_for` 只影响涉及分片、ILM 全集群同版本与存量索引不带 rollover、`_cat` 仅供人读。国产/商业参数均标注「以随版本官方手册为准」。config.mts 中间件分类新增 Elasticsearch 嵌套分组（2 条），进度文件覆盖清单、状态表同步。涉敏审核通过（示例 IP 为 RFC1918，凭据均占位符，无真实主机名） |
 | 2026-12-07 | 新增 network-datacenter-overview.md（数据中心 Overlay 专属总览） | 用户指令「数据中心里面的总览应该跟数据中心相关的技术点有关，而不是现在的重复的总览」。config.mts「数据中心 Overlay」分组首条由重复的「交换/路由总览 → /network-switching」改为「数据中心 Overlay 总览 → /network-datacenter-overview」，新页围绕 Spine-Leaf / Underlay / VXLAN / BGP EVPN / 分布式网关 / M-LAG / DCI 组织；network-switching / network-routing 两篇总览去掉「数据中心 Overlay 方向」的重复自称，三者分工互不重叠。涉敏审核通过 |
 | 2026-12-07 | 网络分类路由/交换/Overlay 共 9 篇文章配置章节改用典型设备型号 | 用户指令「路由技术里面『华为 VRP 配置』这里不要用 VRP，用典型设备型号」。路由 4 篇（RIP / IS-IS / OSPF / BGP）配置章节标题由「华为 VRP 配置」统一改为「典型设备配置（华为 AR3260 / S5731 / NE40E / NE5000E / CE12800 / S6730 / CE6860）」，并在小节开头标注型号与版本族；交换 3 篇与两个总览页的描述行、Overlay 2 篇的「华为 CloudEngine 配置骨架」同步细化为具体型号，全网络分类不再出现「VRP 配置」表述，符合「同分类样式一致」规则。命令字差异一律以随版本官方手册为准。涉敏审核通过 |
 | 2026-12-07 | 每日更新任务增加 Elasticsearch 技术栈（无新增文章） | 用户指令「中间件后面每日更新任务里面增加 Elasticsearch」。把 Elasticsearch 作为中间件第 5 个技术栈纳入每日 23:00 自动化任务：按同分类 ①~⑦ 生命周期从 ① 集群部署逐日生成，文件前缀 `elasticsearch-*.md`，生成时同步在 config.mts 中间件分类下新增 Elasticsearch 分组并沿用 ①~⑦ 标题样式；同步更新 topic-progress.md 同分类规则 / 状态表 / 后续深化方向，以及 index.md 中间件说明。**当前尚无文章，本次未预建空导航分组以避免死链**，待每日任务生成首篇后自动补导航。涉敏审核通过 |

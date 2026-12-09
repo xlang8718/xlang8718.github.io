@@ -183,6 +183,13 @@ const sidebar = [
           { text: '⑥ 性能调优指南', link: '/kafka-tuning' },
           { text: '⑦ 巡检工作清单', link: '/kafka-inspection' }
         ]
+      },
+      {
+        text: 'Elasticsearch',
+        items: [
+          { text: '① 集群部署', link: '/elasticsearch-cluster' },
+          { text: '② 业务对接', link: '/elasticsearch-business' }
+        ]
       }
     ]
   },
