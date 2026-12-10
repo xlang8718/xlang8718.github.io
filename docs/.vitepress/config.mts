@@ -188,7 +188,9 @@ const sidebar = [
         text: 'Elasticsearch',
         items: [
           { text: '① 集群部署', link: '/elasticsearch-cluster' },
-          { text: '② 业务对接', link: '/elasticsearch-business' }
+          { text: '② 业务对接', link: '/elasticsearch-business' },
+          { text: '③ 日常操作', link: '/elasticsearch-daily-ops' },
+          { text: '④ 监控告警', link: '/elasticsearch-alerting' }
         ]
       }
     ]
