@@ -105,6 +105,8 @@
 | 中间件/Elasticsearch | ② 业务对接 | elasticsearch-business.md | 新栈 2026-12-09 |
 | 中间件/Elasticsearch | ③ 日常操作 | elasticsearch-daily-ops.md | 自动 2026-12-11 |
 | 中间件/Elasticsearch | ④ 监控告警 | elasticsearch-alerting.md | 自动 2026-12-11 |
+| 中间件/Elasticsearch | ⑤ 故障处理 | elasticsearch-troubleshooting.md | 自动 2026-12-11 |
+| 中间件/Elasticsearch | ⑥ 性能调优 | elasticsearch-tuning.md | 自动 2026-12-11 |
 | 数据库/Redis | ① 集群部署 | redis-cluster.md | 新栈 2026-12-07 |
 | 数据库/Redis | ② 业务对接 | redis-business.md | 新栈 2026-12-07 |
 | 数据库/Redis | ③ 日常操作 | redis-daily-ops.md | 新栈 2026-12-07 |
@@ -207,7 +209,7 @@
 | **中间件/TongWeb** | ✅ ①~⑦ 全部完成（② 业务对接 2026-12-07 补遗，纠正旧「不适用可跳过」误判） |
 | **中间件/TongLink/Q** | ✅ ①~⑦ 全部完成 |
 | **中间件/Kafka** | ✅ ①~⑦ 全部完成（新栈 2026-12-07，KRaft 4.x 为主干） |
-| **中间件/Elasticsearch** | 🆕 已纳入每日 23:00 更新任务（2026-12-07 用户指令）：作为中间件第 5 个技术栈，按同分类 ①~⑦ 生命周期从 ① 集群部署开始逐日生成；文件前缀 `elasticsearch-*.md`，config.mts 中间件分类下已新增 Elasticsearch 分组并沿用 ①~⑦ 标题样式。**进度：① 集群部署、② 业务对接（2026-12-09）、③ 日常操作、④ 监控告警（2026-12-11）已完成，下次从 ⑤ 故障处理继续**；不跳阶段、不重复 |
+| **中间件/Elasticsearch** | 🆕 已纳入每日 23:00 更新任务（2026-12-07 用户指令）：作为中间件第 5 个技术栈，按同分类 ①~⑦ 生命周期从 ① 集群部署开始逐日生成；文件前缀 `elasticsearch-*.md`，config.mts 中间件分类下已新增 Elasticsearch 分组并沿用 ①~⑦ 标题样式。**进度：① 集群部署、② 业务对接（2026-12-09）、③ 日常操作、④ 监控告警（2026-12-11 早）、⑤ 故障处理、⑥ 性能调优（2026-12-11 晚）已完成，下次从 ⑦ 巡检预防继续，收官后回到后续可选深化方向**；不跳阶段、不重复 |
 | **数据库/MySQL** | ✅ ①~⑦ + **5 篇故障专项**（MDL 连锁阻塞 / 隐式转换索引失效 / 主从静默漂移 / 连接数打满与 admin 管理端口 / RR 间隙锁与死锁）全部完成；由「中间件」拆出为独立顶层「数据库」分类 |
 | **数据库/Redis** | ✅ ①~⑦ + **5 篇故障专项**（fork+COW+THP / 大 Key 阻塞 / Sentinel 脑裂 / 复制积压与全量同步风暴 / 热 Key 打爆单分片）全部完成；由「中间件」归入「数据库」，与 MySQL 并列 |
 | **数据库/达梦 DM8** | ✅ ①~⑦ + **3 篇故障专项**（归档 INVALID 与备库恢复 / Takeover Force 组分裂 / DMDSC 共享存储抖动）全部完成（2026-12-07 五次扩展新栈、八次扩展补专项）；依据达梦在线服务平台官方手册 |
@@ -231,6 +233,7 @@
 
 | 日期 | 文章 | 备注 |
 | :--- | :--- | :--- |
+| 2026-12-11 | elasticsearch-troubleshooting.md、elasticsearch-tuning.md（Elasticsearch ⑤ 故障处理、⑥ 性能调优） | 每日自动任务：Elasticsearch 按中间件 ①~⑦ 生命周期续写。写作前查证 elastic.co 官方《Red or yellow cluster health》（red=主分片未分配/yellow=仅副本、`_cluster/allocation/explain` 逐 decider 诊断、`_cluster/reroute` 免等 1 分钟分配延迟、重启用 `cluster.routing.allocation.enable` 重置为 null）、《High JVM memory pressure》（old 区 used/max 算内存压力、持续 >85% 需降载、禁用 swap/压缩 OOPs/堆≤内存一半、fielddata 与昂贵查询治理）、《Thread pool settings》（`write`/`search` 队列与 rejected、429 与 `EsRejectedExecutionException`、9.x 线程池语义变化、队列非越大越好）、《Tune for indexing speed》（bulk 翻倍基准找拐点/多 worker/refresh=-1 与初始关副本/自增 `_id`/indexing buffer 512MB 上限/本地 SSD）、《Tune for search speed》《Size your shards》（少而大分片、主分片静态、只读 `_shrink`、深分页用 search_after/PIT、`search.max_buckets`/`allow_expensive_queries`）。所有参数名、默认值、指标名、线程池与 Serverless 限制均标注「以随版本官方手册为准」。config.mts 中间件 Elasticsearch 分组增量追加 ⑤⑥ 两条，进度文件覆盖清单与状态表同步（⑦ 未生成，相关链接写纯文本避免 dead link；下次从 ⑦ 巡检预防继续）。结构自查 PASS（fence 成对、代码块外无裸双花括号、语言仅 bash/text/ini）。涉敏审核通过（示例 IP 用占位端点、凭据均占位符、无真实主机名） |
 | 2026-12-11 | elasticsearch-daily-ops.md、elasticsearch-alerting.md（Elasticsearch ③ 日常操作、④ 监控告警） | 每日自动任务：Elasticsearch 按中间件 ①~⑦ 生命周期续写。写作前查证 elastic.co 官方《Cluster health API》（green/yellow/red 分片级定义、`active_shards_percent_as_number`、`wait_for_status`/`wait_for_active_shards`/`timed_out`）、《Cat allocation API》（`disk.used/avail/percent`、`h`/`s` 参数、仅人读不可供应用消费）、《Nodes hot threads API》（`type=cpu/wait/block/mem`、`threads`/`ignore_idle_threads`）、《Nodes stats API》《Thread pool settings》《Slow log settings》《Snapshot and restore》文档，核实快照增量与版本兼容/恢复前置条件、SLM Quartz 语法、磁盘三段水位（low/high/flood_stage）、`exclude._name` 迁分片、副本数/refresh 动态而主分片数静态、`_forcemerge` 仅对只读索引、慢日志索引级设置。参数名、默认值、指标名与 exporter 标签均标注「以随版本官方手册为准」。config.mts 中间件 Elasticsearch 分组增量追加 ③④ 两条，进度文件覆盖清单与状态表同步（下次从 ⑤ 故障处理继续）。结构自查 PASS（fence 成对、代码块外无裸双花括号、语言仅 bash/text/json/yaml）。涉敏审核通过（示例 IP 为 RFC1918，凭据均占位符，无真实主机名） |
 | 2026-12-09 | elasticsearch-cluster.md、elasticsearch-business.md（Elasticsearch 新栈 ① ②） | 每日自动任务：Elasticsearch 按中间件 ①~⑦ 生命周期从 ① 开始逐日生成。写作前查证 elastic.co 官方《Self-managed Elasticsearch installation》《Important Elasticsearch settings》《Node settings》《Discovery and cluster formation settings》《General index settings》《Bulk API》《Index lifecycle management》《Get a compact cluster health summary》文档，核实 node.roles 角色清单与必需角色、quorum 与奇数 master、bootstrap check 开发/生产模式差异、`discovery.seed_hosts` 与 `cluster.initial_master_nodes` 的引导后移除规则、堆默认自动 sizing、数据目录三条禁令、`index.number_of_shards` 创建时固定与 `number_of_replicas` 默认 1、bulk NDJSON 与 `refresh=wait_for` 只影响涉及分片、ILM 全集群同版本与存量索引不带 rollover、`_cat` 仅供人读。国产/商业参数均标注「以随版本官方手册为准」。config.mts 中间件分类新增 Elasticsearch 嵌套分组（2 条），进度文件覆盖清单、状态表同步。涉敏审核通过（示例 IP 为 RFC1918，凭据均占位符，无真实主机名） |
 | 2026-12-07 | 新增 network-datacenter-overview.md（数据中心 Overlay 专属总览） | 用户指令「数据中心里面的总览应该跟数据中心相关的技术点有关，而不是现在的重复的总览」。config.mts「数据中心 Overlay」分组首条由重复的「交换/路由总览 → /network-switching」改为「数据中心 Overlay 总览 → /network-datacenter-overview」，新页围绕 Spine-Leaf / Underlay / VXLAN / BGP EVPN / 分布式网关 / M-LAG / DCI 组织；network-switching / network-routing 两篇总览去掉「数据中心 Overlay 方向」的重复自称，三者分工互不重叠。涉敏审核通过 |

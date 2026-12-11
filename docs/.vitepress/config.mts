@@ -190,7 +190,9 @@ const sidebar = [
           { text: '① 集群部署', link: '/elasticsearch-cluster' },
           { text: '② 业务对接', link: '/elasticsearch-business' },
           { text: '③ 日常操作', link: '/elasticsearch-daily-ops' },
-          { text: '④ 监控告警', link: '/elasticsearch-alerting' }
+          { text: '④ 监控告警', link: '/elasticsearch-alerting' },
+          { text: '⑤ 故障处理', link: '/elasticsearch-troubleshooting' },
+          { text: '⑥ 性能调优', link: '/elasticsearch-tuning' }
         ]
       }
     ]
