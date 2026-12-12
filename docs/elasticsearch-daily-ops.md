@@ -4,7 +4,7 @@
 >
 > 参考：[Cluster health API](https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-cluster-health) · [Cat allocation API](https://www.elastic.co/guide/en/elasticsearch/reference/current/cat-allocation.html) · [Nodes hot threads API](https://www.elastic.co/guide/en/elasticsearch/reference/current/cluster-nodes-hot-threads.html) · [Snapshot and restore](https://www.elastic.co/guide/en/elasticsearch/reference/current/snapshot-restore.html)
 >
-> 相关阅读：[① 集群部署与容量规划](/elasticsearch-cluster) · [② 业务对接规范](/elasticsearch-business) · [④ 监控告警建设](/elasticsearch-alerting)（⑤~⑦ 篇将在每日更新任务中依次补齐）
+> 相关阅读：[① 集群部署与容量规划](/elasticsearch-cluster) · [② 业务对接规范](/elasticsearch-business) · [④ 监控告警建设](/elasticsearch-alerting) · [⑤ 故障处理](/elasticsearch-troubleshooting) · [⑥ 性能调优](/elasticsearch-tuning) · [⑦ 巡检预防](/elasticsearch-inspection)
 
 ---
 

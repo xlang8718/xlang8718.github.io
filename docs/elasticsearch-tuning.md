@@ -4,7 +4,7 @@
 >
 > 参考：[Tune for indexing speed](https://www.elastic.co/guide/en/elasticsearch/reference/current/tune-for-indexing-speed.html) · [Tune for search speed](https://www.elastic.co/guide/en/elasticsearch/reference/current/tune-for-search-speed.html) · [Size your shards](https://www.elastic.co/docs/deploy-manage/production-guidance/optimize-performance/size-shards) · [Tune for disk usage](https://www.elastic.co/guide/en/elasticsearch/reference/current/tune-for-disk-usage.html)
 >
-> 相关阅读：[① 集群部署](/elasticsearch-cluster) · [② 业务对接](/elasticsearch-business) · [③ 日常操作](/elasticsearch-daily-ops) · [④ 监控告警](/elasticsearch-alerting) · [⑤ 故障处理](/elasticsearch-troubleshooting) · ⑦ 巡检预防（将在每日更新任务中补齐）
+> 相关阅读：[① 集群部署](/elasticsearch-cluster) · [② 业务对接](/elasticsearch-business) · [③ 日常操作](/elasticsearch-daily-ops) · [④ 监控告警](/elasticsearch-alerting) · [⑤ 故障处理](/elasticsearch-troubleshooting) · [⑦ 巡检预防](/elasticsearch-inspection)
 
 ---
 
@@ -216,6 +216,6 @@ curl -sS 'http://<es-host>:9200/_nodes/stats?filter_path=nodes.*.thread_pool.wri
 
 - 本文示例 `http://<es-host>:9200` 为占位地址，参数值均为**示例起点**而非通用最优解；所有**参数名、默认值、目标分片大小区间、线程池语义、Serverless 限制**均以随版本官方手册为准，落地前须对照所部署版本核实并压测验证。
 - 调优方法论参考 Elastic 官方《Tune for indexing speed》《Tune for search speed》《Size your shards》《High JVM memory pressure》整理，结合运维实践补充闭环与避坑。
-- 系列上一篇：[⑤ 故障处理](/elasticsearch-troubleshooting)；⑦ 巡检预防将在每日更新任务中补齐，届时把本篇的基线与阈值固化进巡检清单。
+- 系列上一篇：[⑤ 故障处理](/elasticsearch-troubleshooting)；系列下一篇：[⑦ 巡检预防](/elasticsearch-inspection)（本篇的基线与阈值已固化进巡检清单）。
 
 > 本文由栈师依据 Elastic 官方文档与运维实践整理，示例地址均为占位符，未包含任何真实主机、账号或凭据。

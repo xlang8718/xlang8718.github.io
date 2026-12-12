@@ -4,7 +4,7 @@
 >
 > 参考：[Self-managed Elasticsearch installation](https://www.elastic.co/docs/deploy-manage/deploy/self-managed/installing-elasticsearch) · [Important Elasticsearch settings](https://www.elastic.co/docs/deploy-manage/deploy/self-managed/important-settings-configuration) · [Node settings](https://www.elastic.co/docs/reference/elasticsearch/configuration-reference/node-settings) · [Discovery and cluster formation settings](https://www.elastic.co/guide/en/elasticsearch/reference/master/modules-discovery-settings.html)
 >
-> 相关阅读：[② 业务对接规范](/elasticsearch-business)（后续 ③~⑦ 篇将在每日更新任务中依次补齐）
+> 相关阅读：[② 业务对接规范](/elasticsearch-business) · [③ 日常操作](/elasticsearch-daily-ops) · [④ 监控告警](/elasticsearch-alerting) · [⑤ 故障处理](/elasticsearch-troubleshooting) · [⑥ 性能调优](/elasticsearch-tuning) · [⑦ 巡检预防](/elasticsearch-inspection)
 
 ---
 

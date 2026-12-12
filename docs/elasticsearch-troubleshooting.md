@@ -4,7 +4,7 @@
 >
 > 参考：[Red or yellow cluster health](https://www.elastic.co/docs/troubleshoot/elasticsearch/red-yellow-cluster-status) · [High JVM memory pressure](https://www.elastic.co/docs/troubleshoot/elasticsearch/high-jvm-memory-pressure) · [Thread pool settings](https://www.elastic.co/guide/en/elasticsearch/reference/current/modules-threadpool.html) · [Cluster allocation explain API](https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-cluster-allocation-explain)
 >
-> 相关阅读：[① 集群部署](/elasticsearch-cluster) · [② 业务对接](/elasticsearch-business) · [③ 日常操作](/elasticsearch-daily-ops) · [④ 监控告警](/elasticsearch-alerting) · [⑥ 性能调优](/elasticsearch-tuning) · ⑦ 巡检预防（将在每日更新任务中补齐）
+> 相关阅读：[① 集群部署](/elasticsearch-cluster) · [② 业务对接](/elasticsearch-business) · [③ 日常操作](/elasticsearch-daily-ops) · [④ 监控告警](/elasticsearch-alerting) · [⑥ 性能调优](/elasticsearch-tuning) · [⑦ 巡检预防](/elasticsearch-inspection)
 
 ---
 
@@ -285,6 +285,6 @@ RPO/RTO 评估与数据是否需从快照补回：____
 - 本文命令基于 Elasticsearch REST API，示例中 `http://<es-host>:9200` 为占位地址，请替换为实际访问端点；账号口令一律走环境变量或密钥管理系统，不落明文。
 - 文中涉及的**参数名、默认值、指标名、线程池语义（9.x 起 `search` / `write_coordination` 有调整）、磁盘水位百分比**均标注「以随版本官方手册为准」，落地前请对照所部署版本的官方文档核实。
 - 排障方法论参考 Elastic 官方排障文档体系，结合运维实践整理；`jq` 仅用于示例化处理输出，生产环境可用任意 JSON 工具替代。
-- 系列下一篇：[⑥ 性能调优](/elasticsearch-tuning)（吞吐、延迟与资源的取舍）；⑦ 巡检预防将在每日更新任务中补齐。
+- 系列下一篇：[⑥ 性能调优](/elasticsearch-tuning)（吞吐、延迟与资源的取舍）；系列收官篇：[⑦ 巡检预防](/elasticsearch-inspection)。
 
 > 本文由栈师依据 Elastic 官方文档与运维实践整理，示例地址均为占位符，未包含任何真实主机、账号或凭据。

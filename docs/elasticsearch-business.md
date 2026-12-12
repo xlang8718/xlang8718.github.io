@@ -4,7 +4,7 @@
 >
 > 参考：[Elasticsearch API 文档](https://www.elastic.co/docs/api/doc/elasticsearch/group/endpoint-index) · [Bulk API](https://www.elastic.co/guide/en/elasticsearch/reference/current/docs-bulk.html) · [Index lifecycle management](https://www.elastic.co/docs/manage-data/lifecycle/index-lifecycle-management) · [General index settings](https://www.elastic.co/guide/en/elasticsearch/reference/master/index-modules.html)
 >
-> 相关阅读：[① 集群部署与容量规划](/elasticsearch-cluster)（后续 ③~⑦ 篇将在每日更新任务中依次补齐）
+> 相关阅读：[① 集群部署与容量规划](/elasticsearch-cluster) · [③ 日常操作](/elasticsearch-daily-ops) · [④ 监控告警](/elasticsearch-alerting) · [⑤ 故障处理](/elasticsearch-troubleshooting) · [⑥ 性能调优](/elasticsearch-tuning) · [⑦ 巡检预防](/elasticsearch-inspection)
 
 ---
 
@@ -270,4 +270,4 @@ PUT /_ilm/policy/logs-order-30d
 - 写作前查证：Elastic 官方《Create a new document in the index》《Bulk index or delete documents》《Index lifecycle management》《General index settings》《Get a compact cluster health summary》与角色权限文档。
 - 涉敏规则：不含真实公网 IP、真实主机名、明文口令、个人邮箱与手机号；代码块语言标记仅使用 VitePress 支持的高亮器。
 
-> ➡️ 索引建好之后，日常怎么查状态、改设置、做快照？将在后续「③ 日常操作速查」篇补齐。
+> ➡️ 索引建好之后，日常怎么查状态、改设置、做快照？见 [③ 日常操作](/elasticsearch-daily-ops)。

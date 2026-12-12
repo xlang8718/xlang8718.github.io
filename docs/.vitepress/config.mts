@@ -110,7 +110,8 @@ const sidebar = [
           { text: '④ 网络架构', link: '/openstack-alerting' },
           { text: '⑤ 编排与调度架构', link: '/openstack-troubleshooting' },
           { text: '⑥ 可观测性与告警架构', link: '/openstack-tuning' },
-          { text: '⑦ 高可靠与故障域设计', link: '/openstack-inspection' }
+          { text: '⑦ 高可靠与故障域设计', link: '/openstack-inspection' },
+          { text: '专项：NoValidHost 与 Placement 库存不一致', link: '/openstack-fault-novalidhost' }
         ]
       },
       {
@@ -192,7 +193,8 @@ const sidebar = [
           { text: '③ 日常操作', link: '/elasticsearch-daily-ops' },
           { text: '④ 监控告警', link: '/elasticsearch-alerting' },
           { text: '⑤ 故障处理', link: '/elasticsearch-troubleshooting' },
-          { text: '⑥ 性能调优', link: '/elasticsearch-tuning' }
+          { text: '⑥ 性能调优', link: '/elasticsearch-tuning' },
+          { text: '⑦ 巡检预防', link: '/elasticsearch-inspection' }
         ]
       }
     ]

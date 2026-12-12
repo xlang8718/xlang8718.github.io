@@ -4,7 +4,7 @@
 >
 > 参考：[Monitoring Elasticsearch](https://www.elastic.co/docs/deploy-manage/monitor/monitoring-elasticsearch) · [Nodes stats API](https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-nodes-stats) · [Thread pool settings](https://www.elastic.co/guide/en/elasticsearch/reference/current/modules-threadpool.html) · [Slow log settings](https://www.elastic.co/guide/en/elasticsearch/reference/current/index-modules-slowlog.html)
 >
-> 相关阅读：[① 集群部署与容量规划](/elasticsearch-cluster) · [② 业务对接规范](/elasticsearch-business) · [③ 日常操作速查](/elasticsearch-daily-ops)（⑤~⑦ 篇将在每日更新任务中依次补齐）
+> 相关阅读：[① 集群部署与容量规划](/elasticsearch-cluster) · [② 业务对接规范](/elasticsearch-business) · [③ 日常操作速查](/elasticsearch-daily-ops) · [⑤ 故障处理](/elasticsearch-troubleshooting) · [⑥ 性能调优](/elasticsearch-tuning) · [⑦ 巡检预防](/elasticsearch-inspection)
 
 ---
 
@@ -252,4 +252,4 @@ P2 规则：□堆高位 □GC 突增 □未分配分片 □线程池排队
 - 写作前查证：Elastic 官方《Monitoring Elasticsearch》《Nodes stats API》《Cluster health API》《Thread pool settings》《Slow log settings》文档。
 - 涉敏规则：不含真实公网 IP、真实主机名、明文口令、个人邮箱与手机号；PromQL 用 `text` 代码块，annotations 用纯文本占位，代码块语言标记仅使用 VitePress 支持的高亮器。
 
-> ➡️ 采集与告警就绪后，故障发生时如何按 SOP 定位与恢复？后续 ⑤ 故障处理手册将展开（按每日更新任务依次补齐）。
+> ➡️ 采集与告警就绪后，故障发生时如何按 SOP 定位与恢复？见 [⑤ 故障处理](/elasticsearch-troubleshooting)。
