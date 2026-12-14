@@ -111,7 +111,9 @@ const sidebar = [
           { text: '⑤ 编排与调度架构', link: '/openstack-troubleshooting' },
           { text: '⑥ 可观测性与告警架构', link: '/openstack-tuning' },
           { text: '⑦ 高可靠与故障域设计', link: '/openstack-inspection' },
-          { text: '专项：NoValidHost 与 Placement 库存不一致', link: '/openstack-fault-novalidhost' }
+          { text: '专项：NoValidHost 与 Placement 库存不一致', link: '/openstack-fault-novalidhost' },
+          { text: '专项：Overlay MTU 黑洞（大包不通）', link: '/openstack-fault-mtu-blackhole' },
+          { text: '专项：RabbitMQ 分区与 Galera 仲裁丢失', link: '/openstack-fault-rabbitmq-galera' }
         ]
       },
       {
