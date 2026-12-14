@@ -130,7 +130,9 @@ const sidebar = [
           { text: '专项：控制面证书过期与 CSR 积压', link: '/openshift-fault-expired-certs' },
           { text: '专项：MCP 卡 UPDATING 与 drain 阻塞', link: '/openshift-fault-mcp-drain' },
           { text: '专项：SCC 拒绝任意 UID', link: '/openshift-fault-scc-uid' },
-          { text: '专项：坏 Route 拖垮 Router', link: '/openshift-fault-router-reload' }
+          { text: '专项：坏 Route 拖垮 Router', link: '/openshift-fault-router-reload' },
+          { text: '专项：Geneve 大包不通（6081/MTU）', link: '/openshift-fault-ovn-geneve-mtu' },
+          { text: '专项：默认 Ingress 证书过期与分片失配', link: '/openshift-fault-ingress-cert-sharding' }
         ]
       }
     ]
