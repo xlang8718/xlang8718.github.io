@@ -53,7 +53,9 @@ const sidebar = [
       { text: 'Docker 故障处理手册', link: '/docker-troubleshooting' },
       { text: 'Docker 监控告警建设', link: '/docker-alerting' },
       { text: 'Docker 性能调优指南', link: '/docker-tuning' },
-      { text: 'Docker 巡检工作清单', link: '/docker-inspection' }
+      { text: 'Docker 巡检工作清单', link: '/docker-inspection' },
+      { text: 'Docker Compose 基础入门与核心概念', link: '/docker-compose-basics' },
+      { text: 'Docker Compose compose.yaml 语法与指令参考', link: '/docker-compose-syntax' }
     ]
   },
   {
