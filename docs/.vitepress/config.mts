@@ -57,7 +57,9 @@ const sidebar = [
       { text: 'Docker Compose 基础入门与核心概念', link: '/docker-compose-basics' },
       { text: 'Docker Compose compose.yaml 语法与指令参考', link: '/docker-compose-syntax' },
       { text: 'Docker Compose 多服务编排实战', link: '/docker-compose-multi-service' },
-      { text: 'Docker Compose 环境变量、.env 与多文件覆盖', link: '/docker-compose-env-overrides' }
+      { text: 'Docker Compose 环境变量、.env 与多文件覆盖', link: '/docker-compose-env-overrides' },
+      { text: 'Docker Compose 生产部署、systemd 托管与资源治理', link: '/docker-compose-production' },
+      { text: 'Docker Compose 常见故障排查', link: '/docker-compose-troubleshooting' }
     ]
   },
   {
