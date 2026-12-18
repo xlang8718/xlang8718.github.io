@@ -206,6 +206,16 @@ const sidebar = [
           { text: '⑥ 性能调优', link: '/elasticsearch-tuning' },
           { text: '⑦ 巡检预防', link: '/elasticsearch-inspection' }
         ]
+      },
+      {
+        text: 'IBM MQ 9.3',
+        items: [
+          { text: '① 理论概念与核心架构', link: '/ibmmq-concepts' },
+          { text: '② 安装部署实战', link: '/ibmmq-deployment' },
+          { text: '③ 业务对接规范', link: '/ibmmq-business' },
+          { text: '④ 运维操作速查', link: '/ibmmq-operations' },
+          { text: '⑤ 故障排查手册', link: '/ibmmq-troubleshooting' }
+        ]
       }
     ]
   },
