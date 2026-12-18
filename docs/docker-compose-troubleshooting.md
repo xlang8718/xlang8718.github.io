@@ -1,7 +1,7 @@
 # Docker Compose 常见故障排查
 ---
 
-> 📌 **系列说明**：本文是「Docker Compose 专题系列」第 6 篇，承接[多服务编排实战](/docker-compose-multi-service)、[环境变量与多文件覆盖](/docker-compose-env-overrides)与[生产部署、systemd 托管与资源治理](/docker-compose-production)，按「先定位范围 → 再看渲染配置 → 然后看容器状态 → 最后看日志与网络」的顺序，把 Compose 高频故障收敛成可复用的处置路径。后续「性能调优」「巡检工作清单」尚在整理（纯文本引用）。
+> 📌 **系列说明**：本文是「Docker Compose 专题系列」第 6 篇，承接[多服务编排实战](/docker-compose-multi-service)、[环境变量与多文件覆盖](/docker-compose-env-overrides)与[生产部署、systemd 托管与资源治理](/docker-compose-production)，按「先定位范围 → 再看渲染配置 → 然后看容器状态 → 最后看日志与网络」的顺序，把 Compose 高频故障收敛成可复用的处置路径。后续见[性能与资源调优](/docker-compose-tuning)与[巡检工作清单](/docker-compose-inspection)。
 
 Compose 的报错大多不是「Compose 本身坏了」，而是配置渲染、镜像、容器、网络、存储五层中的某一层与预期不符。排障的关键是先确定**问题在哪一层**，避免一上来就 `down -v` 重来——那往往会把证据和数据一起清掉。
 

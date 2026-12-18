@@ -4,7 +4,7 @@
 >
 > 参考：[IBM MQ 9.3 文档](https://www.ibm.com/docs/en/ibm-mq/9.3.x) · [Distributed queuing components](https://www.ibm.com/docs/en/ibm-mq/9.3.x?topic=clusters-distributed-queuing-components) · [Cluster repository](https://www.ibm.com/docs/en/ibm-mq/9.3.x?topic=components-cluster-repository) · [dspmq](https://www.ibm.com/docs/en/ibm-mq/9.3.x?topic=reference-dspmq-display-queue-managers)
 >
-> 相关阅读：[② 安装部署](/ibmmq-deployment) · [③ 业务对接](/ibmmq-business) · [④ 运维操作](/ibmmq-operations) · [⑤ 故障排查](/ibmmq-troubleshooting)
+> 相关阅读：[② 安装部署](/ibmmq-deployment) · [③ 业务对接](/ibmmq-business) · [④ 运维操作](/ibmmq-operations) · [⑤ 故障排查](/ibmmq-troubleshooting) · [⑥ 巡检清单](/ibmmq-inspection)
 
 ---
 

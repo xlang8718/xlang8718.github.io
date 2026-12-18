@@ -4,7 +4,7 @@
 >
 > 参考：[Messages（AMQ/返回码）](https://www.ibm.com/docs/en/ibm-mq/9.3.x?topic=messages-index) · [Troubleshooting IBM MQ](https://www.ibm.com/docs/en/ibm-mq/9.3.x?topic=troubleshooting-index) · [DISPLAY CHSTATUS](https://www.ibm.com/docs/en/ibm-mq/9.3.x?topic=reference-display-chstatus-display-channel-status)
 >
-> 相关阅读：[① 理论概念与核心架构](/ibmmq-concepts) · [② 安装部署](/ibmmq-deployment) · [③ 业务对接](/ibmmq-business) · [④ 运维操作](/ibmmq-operations)
+> 相关阅读：[① 理论概念与核心架构](/ibmmq-concepts) · [② 安装部署](/ibmmq-deployment) · [③ 业务对接](/ibmmq-business) · [④ 运维操作](/ibmmq-operations) · [⑥ 巡检清单](/ibmmq-inspection)
 
 ---
 

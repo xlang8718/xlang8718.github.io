@@ -4,7 +4,7 @@
 >
 > 参考：[Installing IBM MQ on Linux](https://www.ibm.com/docs/en/ibm-mq/9.3.x?topic=linux-installing-mq) · [setmqinst](https://www.ibm.com/docs/en/ibm-mq/9.3.x?topic=reference-setmqinst-set-installation) · [Multi-Instance 教程（IBM Support）](https://www.ibm.com/support/pages/node/6985543)
 >
-> 相关阅读：[① 理论概念与核心架构](/ibmmq-concepts) · [③ 业务对接](/ibmmq-business) · [④ 运维操作](/ibmmq-operations) · [⑤ 故障排查](/ibmmq-troubleshooting)
+> 相关阅读：[① 理论概念与核心架构](/ibmmq-concepts) · [③ 业务对接](/ibmmq-business) · [④ 运维操作](/ibmmq-operations) · [⑤ 故障排查](/ibmmq-troubleshooting) · [⑥ 巡检清单](/ibmmq-inspection)
 
 ---
 

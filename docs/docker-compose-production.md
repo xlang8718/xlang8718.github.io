@@ -1,7 +1,7 @@
 # Docker Compose 生产部署、systemd 托管与资源治理
 ---
 
-> 📌 **系列说明**：本文是「Docker Compose 专题系列」第 5 篇，承接[基础入门与核心概念](/docker-compose-basics)、[compose.yaml 语法与指令参考](/docker-compose-syntax)、[多服务编排实战](/docker-compose-multi-service)与[环境变量、.env 与多文件覆盖](/docker-compose-env-overrides)，聚焦单机生产落地：生产化改造、systemd 托管、资源限制与镜像治理。下一篇见[常见故障排查](/docker-compose-troubleshooting)；「性能调优」「巡检工作清单」尚在整理（纯文本引用）。
+> 📌 **系列说明**：本文是「Docker Compose 专题系列」第 5 篇，承接[基础入门与核心概念](/docker-compose-basics)、[compose.yaml 语法与指令参考](/docker-compose-syntax)、[多服务编排实战](/docker-compose-multi-service)与[环境变量、.env 与多文件覆盖](/docker-compose-env-overrides)，聚焦单机生产落地：生产化改造、systemd 托管、资源限制与镜像治理。后续见[常见故障排查](/docker-compose-troubleshooting)、[性能与资源调优](/docker-compose-tuning)与[巡检工作清单](/docker-compose-inspection)。
 
 Compose 在开发环境「能用」与在生产环境「稳、可控、可回滚」是两回事。生产化的核心不是多写几个字段，而是把**不可控因素收敛**：代码不挂在宿主机、配置与镜像分离、资源有边界、开机能自启、升级可回滚、日志有上限。本文以 v2（`docker compose` 插件，v1 已退役）为主，给出单机生产部署的完整骨架。
 

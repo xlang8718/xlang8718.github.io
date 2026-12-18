@@ -4,7 +4,7 @@
 >
 > 参考：[dspmq](https://www.ibm.com/docs/en/ibm-mq/9.3.x?topic=reference-dspmq-display-queue-managers) · [runmqsc](https://www.ibm.com/docs/en/ibm-mq/9.3.x?topic=reference-runmqsc-run-mq-commands) · [DISPLAY QSTATUS](https://www.ibm.com/docs/en/ibm-mq/9.3.x?topic=reference-display-qstatus-display-queue-status)
 >
-> 相关阅读：[① 理论概念与核心架构](/ibmmq-concepts) · [② 安装部署](/ibmmq-deployment) · [③ 业务对接](/ibmmq-business) · [⑤ 故障排查](/ibmmq-troubleshooting)
+> 相关阅读：[① 理论概念与核心架构](/ibmmq-concepts) · [② 安装部署](/ibmmq-deployment) · [③ 业务对接](/ibmmq-business) · [⑤ 故障排查](/ibmmq-troubleshooting) · [⑥ 巡检清单](/ibmmq-inspection)
 
 ---
 

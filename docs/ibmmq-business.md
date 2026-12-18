@@ -4,7 +4,7 @@
 >
 > 参考：[IBM MQ 9.3 文档](https://www.ibm.com/docs/en/ibm-mq/9.3.x) · [IBM MQ classes for JMS](https://www.ibm.com/docs/en/ibm-mq/9.3.x?topic=jms-index) · [Client Channel Definition Table](https://www.ibm.com/docs/en/ibm-mq/9.3.x?topic=clients-client-channel-definition-table)
 >
-> 相关阅读：[① 理论概念与核心架构](/ibmmq-concepts) · [② 安装部署](/ibmmq-deployment) · [④ 运维操作](/ibmmq-operations) · [⑤ 故障排查](/ibmmq-troubleshooting)
+> 相关阅读：[① 理论概念与核心架构](/ibmmq-concepts) · [② 安装部署](/ibmmq-deployment) · [④ 运维操作](/ibmmq-operations) · [⑤ 故障排查](/ibmmq-troubleshooting) · [⑥ 巡检清单](/ibmmq-inspection)
 
 ---
 

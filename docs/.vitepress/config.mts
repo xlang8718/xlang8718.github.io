@@ -59,7 +59,9 @@ const sidebar = [
       { text: 'Docker Compose 多服务编排实战', link: '/docker-compose-multi-service' },
       { text: 'Docker Compose 环境变量、.env 与多文件覆盖', link: '/docker-compose-env-overrides' },
       { text: 'Docker Compose 生产部署、systemd 托管与资源治理', link: '/docker-compose-production' },
-      { text: 'Docker Compose 常见故障排查', link: '/docker-compose-troubleshooting' }
+      { text: 'Docker Compose 常见故障排查', link: '/docker-compose-troubleshooting' },
+      { text: 'Docker Compose 性能与资源调优', link: '/docker-compose-tuning' },
+      { text: 'Docker Compose 巡检工作清单', link: '/docker-compose-inspection' }
     ]
   },
   {
@@ -214,7 +216,8 @@ const sidebar = [
           { text: '② 安装部署实战', link: '/ibmmq-deployment' },
           { text: '③ 业务对接规范', link: '/ibmmq-business' },
           { text: '④ 运维操作速查', link: '/ibmmq-operations' },
-          { text: '⑤ 故障排查手册', link: '/ibmmq-troubleshooting' }
+          { text: '⑤ 故障排查手册', link: '/ibmmq-troubleshooting' },
+          { text: '⑥ 巡检工作清单', link: '/ibmmq-inspection' }
         ]
       }
     ]
