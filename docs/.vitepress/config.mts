@@ -243,6 +243,13 @@ const sidebar = [
         ]
       },
       {
+        text: 'PostgreSQL',
+        items: [
+          { text: '① 集群部署与高可用选型', link: '/postgresql-cluster' },
+          { text: '② 业务对接规范', link: '/postgresql-business' }
+        ]
+      },
+      {
         text: 'Redis',
         items: [
           { text: '① 高可用部署选型', link: '/redis-cluster' },
