@@ -246,7 +246,9 @@ const sidebar = [
         text: 'PostgreSQL',
         items: [
           { text: '① 集群部署与高可用选型', link: '/postgresql-cluster' },
-          { text: '② 业务对接规范', link: '/postgresql-business' }
+          { text: '② 业务对接规范', link: '/postgresql-business' },
+          { text: '③ 日常操作速查', link: '/postgresql-daily-ops' },
+          { text: '④ 监控告警建设', link: '/postgresql-alerting' }
         ]
       },
       {

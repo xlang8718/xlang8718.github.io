@@ -4,7 +4,7 @@
 >
 > 参考：[High Availability, Load Balancing, and Replication](https://www.postgresql.org/docs/current/high-availability.html) · [Log-Shipping Standby Servers](https://www.postgresql.org/docs/current/warm-standby.html) · [pg_basebackup](https://www.postgresql.org/docs/current/app-pgbasebackup.html) · [Versioning Policy](https://www.postgresql.org/support/versioning/)
 >
-> 相关阅读：[② 业务对接规范](/postgresql-business) · ③ 日常操作速查（整理中） · ④ 监控告警建设（整理中） · ⑤ 故障处理手册（整理中） · ⑥ 性能调优指南（整理中） · ⑦ 巡检工作清单（整理中）
+> 相关阅读：[② 业务对接规范](/postgresql-business) · [③ 日常操作速查](/postgresql-daily-ops) · [④ 监控告警建设](/postgresql-alerting) · ⑤ 故障处理手册（整理中） · ⑥ 性能调优指南（整理中） · ⑦ 巡检工作清单（整理中）
 
 ---
 
@@ -244,4 +244,4 @@ pg_rewind --target-pgdata=/var/lib/pgsql/data \
 - 官方文档：postgresql.org 的 *High Availability / Continuous Archiving and Point-in-Time Recovery / Log-Shipping and Streaming Replication / pg_basebackup / Versioning Policy*（访问日期：2026-12-19）。
 - 所有版本号、参数名、默认值、命令选项、状态字段**以随版本官方手册为准**；本文命令示例基于当前主流大版本，旧版本存在差异时请对照对应版本文档。
 - 文中 IP 均为 RFC5737（192.0.2.x / 203.0.113.x）与 RFC1918（10.x）文档示例地址，主机名为占位符，口令统一用 `<...>` 占位，不含任何真实环境信息。
-- 本系列 ③~⑦ 尚在整理，相关条目先以纯文本列出，待对应文章生成后再补为站内链接。
+- 本系列 ⑤~⑦ 尚在整理，相关条目先以纯文本列出，待对应文章生成后再补为站内链接。
