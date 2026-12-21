@@ -271,7 +271,9 @@ const sidebar = [
           { text: '① 集群部署与高可用选型', link: '/postgresql-cluster' },
           { text: '② 业务对接规范', link: '/postgresql-business' },
           { text: '③ 日常操作速查', link: '/postgresql-daily-ops' },
-          { text: '④ 监控告警建设', link: '/postgresql-alerting' }
+          { text: '④ 监控告警建设', link: '/postgresql-alerting' },
+          { text: '⑤ 故障处理手册', link: '/postgresql-troubleshooting' },
+          { text: '⑥ 性能调优指南', link: '/postgresql-tuning' }
         ]
       },
       {

@@ -4,7 +4,7 @@
 >
 > 参考：[psql](https://www.postgresql.org/docs/current/app-psql.html) · [pg_dump](https://www.postgresql.org/docs/current/app-pgdump.html) · [pg_restore](https://www.postgresql.org/docs/current/app-pgrestore.html) · [Routine Vacuuming](https://www.postgresql.org/docs/current/routine-vacuuming.html) · [Cumulative Statistics](https://www.postgresql.org/docs/current/monitoring-stats.html)
 >
-> 相关阅读：[① 集群部署与高可用选型](/postgresql-cluster) · [② 业务对接规范](/postgresql-business) · ④ 监控告警建设（整理中） · ⑤ 故障处理手册（整理中） · ⑥ 性能调优指南（整理中） · ⑦ 巡检工作清单（整理中）
+> 相关阅读：[① 集群部署与高可用选型](/postgresql-cluster) · [② 业务对接规范](/postgresql-business) · [④ 监控告警建设](/postgresql-alerting) · [⑤ 故障处理手册](/postgresql-troubleshooting) · [⑥ 性能调优指南](/postgresql-tuning) · ⑦ 巡检工作清单（整理中）
 
 ---
 
@@ -297,4 +297,4 @@ FROM pg_stat_archiver;
 - 官方文档：postgresql.org 的 *psql / pg_dump / pg_restore / Routine Vacuuming / Cumulative Statistics System*（访问日期：2026-12-20）。
 - 所有命令拼写、参数名、默认值、格式语义与字段名**以随版本官方手册为准**；旧版本差异（如 `total_time`→`total_exec_time`、`wal_keep_segments`→`wal_keep_size`）请对照对应版本文档。
 - 文中 IP 均为 RFC5737 文档示例地址（192.0.2.x），主机名为占位符，口令统一用 `<...>` 占位，不含任何真实环境信息。
-- 本系列 ④~⑦ 尚在整理，相关条目先以纯文本列出，待对应文章生成后再补为站内链接。
+- 本系列 ⑦ 尚在整理，相关条目先以纯文本列出，待对应文章生成后再补为站内链接。

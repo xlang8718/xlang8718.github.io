@@ -4,7 +4,7 @@
 >
 > 参考：[Client Authentication](https://www.postgresql.org/docs/current/client-authentication.html) · [Database Roles and Privileges](https://www.postgresql.org/docs/current/ddl-priv.html) · [Transaction Isolation](https://www.postgresql.org/docs/current/transaction-iso.html) · [libpq connection strings](https://www.postgresql.org/docs/current/libpq-connect.html)
 >
-> 相关阅读：[① 集群部署与高可用选型](/postgresql-cluster) · [③ 日常操作速查](/postgresql-daily-ops) · [④ 监控告警建设](/postgresql-alerting) · ⑤ 故障处理手册（整理中） · ⑥ 性能调优指南（整理中） · ⑦ 巡检工作清单（整理中）
+> 相关阅读：[① 集群部署与高可用选型](/postgresql-cluster) · [③ 日常操作速查](/postgresql-daily-ops) · [④ 监控告警建设](/postgresql-alerting) · [⑤ 故障处理手册](/postgresql-troubleshooting) · [⑥ 性能调优指南](/postgresql-tuning) · ⑦ 巡检工作清单（整理中）
 
 ---
 
@@ -219,4 +219,4 @@ ORDER BY created_at DESC LIMIT 50;
 - 官方文档：postgresql.org 的 *Client Authentication / Database Roles and Privileges / Transaction Isolation / libpq / SCRAM-SHA-256 / ALTER DEFAULT PRIVILEGES*（访问日期：2026-12-19）。
 - 所有参数名、默认值、隔离级别语义、认证方法、连接串语法**以随版本官方手册为准**；PG15+ 权限模型变化以对应版本文档核对。
 - 文中 IP 均为 RFC5737 文档示例地址（192.0.2.x / 203.0.113.x），主机名为占位符，账号口令统一用 `<...>` 占位，不含任何真实环境信息。
-- 本系列 ⑤~⑦ 尚在整理，相关条目先以纯文本列出，待对应文章生成后再补为站内链接。
+- 本系列 ⑦ 尚在整理，相关条目先以纯文本列出，待对应文章生成后再补为站内链接。

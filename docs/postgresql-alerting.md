@@ -4,7 +4,7 @@
 >
 > 参考：[Monitoring Database Activity](https://www.postgresql.org/docs/current/monitoring.html) · [Cumulative Statistics](https://www.postgresql.org/docs/current/monitoring-stats.html) · [pg_stat_statements](https://www.postgresql.org/docs/current/pgstatstatements.html) · [pg_stat_archiver](https://www.postgresql.org/docs/current/monitoring-stats.html#MONITORING-PG-STAT-ARCHIVER-VIEW)
 >
-> 相关阅读：[① 集群部署与高可用选型](/postgresql-cluster) · [② 业务对接规范](/postgresql-business) · [③ 日常操作速查](/postgresql-daily-ops) · ⑤ 故障处理手册（整理中） · ⑥ 性能调优指南（整理中） · ⑦ 巡检工作清单（整理中）
+> 相关阅读：[① 集群部署与高可用选型](/postgresql-cluster) · [② 业务对接规范](/postgresql-business) · [③ 日常操作速查](/postgresql-daily-ops) · [⑤ 故障处理手册](/postgresql-troubleshooting) · [⑥ 性能调优指南](/postgresql-tuning) · ⑦ 巡检工作清单（整理中）
 
 ---
 
@@ -277,4 +277,4 @@ SELECT pg_is_in_recovery(), pg_last_wal_receive_lsn(), pg_last_wal_replay_lsn();
 - 官方文档：postgresql.org 的 *Monitoring Database Activity / Cumulative Statistics System / pg_stat_statements / pg_stat_archiver / pg_stat_replication / Routine Vacuuming*（访问日期：2026-12-20）。
 - 所有视图名、字段名、函数名、默认值与状态语义**以随版本官方手册为准**；PG13 前后语句计时字段更名等差异请对照对应版本文档。
 - 文中地址 `pg-exporter.example.com` 为文档示例域名，账号口令用 `<...>` 占位，不含任何真实主机名或凭据。
-- 告警阈值为建议起点，需结合现场基线调整；本系列 ⑤~⑦ 尚在整理，相关条目先以纯文本列出，待对应文章生成后再补为站内链接。
+- 告警阈值为建议起点，需结合现场基线调整；本系列 ⑦ 尚在整理，相关条目先以纯文本列出，待对应文章生成后再补为站内链接。
