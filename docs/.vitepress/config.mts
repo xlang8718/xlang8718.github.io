@@ -4,9 +4,11 @@ import { defineConfig } from 'vitepress'
 const sidebar = [
   {
     text: '网络',
+    collapsed: true,
     items: [
       {
         text: '交换技术',
+        collapsed: true,
         items: [
           { text: '交换技术总览', link: '/network-switching' },
           { text: 'VLAN 虚拟局域网', link: '/network-vlan' },
@@ -16,6 +18,7 @@ const sidebar = [
       },
       {
         text: '路由技术',
+        collapsed: true,
         items: [
           { text: '路由技术总览', link: '/network-routing' },
           { text: 'RIP 路由协议', link: '/network-rip' },
@@ -26,6 +29,7 @@ const sidebar = [
       },
       {
         text: '数据中心 Overlay',
+        collapsed: true,
         items: [
           { text: '数据中心 Overlay 总览', link: '/network-datacenter-overview' },
           { text: 'VXLAN 大二层 Overlay', link: '/network-vxlan' },
@@ -34,6 +38,7 @@ const sidebar = [
       },
       {
         text: 'M-LAG 与高可靠',
+        collapsed: true,
         items: [
           { text: 'M-LAG链路聚合', link: '/M-LAG' },
           { text: 'M-LAG 日常操作速查', link: '/mlag-daily-ops' },
@@ -47,6 +52,7 @@ const sidebar = [
   },
   {
     text: 'Docker',
+    collapsed: true,
     items: [
       { text: 'Docker 运维命令', link: '/docker-ops' },
       { text: 'Docker 镜像加速', link: '/docker-mirror' },
@@ -66,9 +72,11 @@ const sidebar = [
   },
   {
     text: 'Linux',
+    collapsed: true,
     items: [
       {
         text: 'Linux 运维实战',
+        collapsed: true,
         items: [
           { text: '① 常用命令速查与文本三剑客', link: '/linux-command-quickref' },
           { text: '② Shell 编程从入门到实战', link: '/shell-programming' },
@@ -90,15 +98,18 @@ const sidebar = [
   },
   {
     text: 'DevOps 自动化',
+    collapsed: true,
     items: [
       { text: 'Ansible 运维速查与 Playbook 实战', link: '/ansible-ops' }
     ]
   },
   {
     text: '云计算',
+    collapsed: true,
     items: [
       {
         text: 'Kubernetes',
+        collapsed: true,
         items: [
           { text: '① 总体架构与集群部署', link: '/kubectl-command' },
           { text: '② 节点与容器运行时架构', link: '/k8s-inspection' },
@@ -111,6 +122,7 @@ const sidebar = [
       },
       {
         text: 'OpenStack',
+        collapsed: true,
         items: [
           { text: '① 总体架构与部署', link: '/openstack-cluster' },
           { text: '② 计算虚拟化架构', link: '/openstack-business' },
@@ -126,6 +138,7 @@ const sidebar = [
       },
       {
         text: 'OpenShift',
+        collapsed: true,
         items: [
           { text: '① 总体架构与集群部署', link: '/openshift-cluster' },
           { text: '② 节点与容器运行时架构', link: '/openshift-business' },
@@ -147,9 +160,11 @@ const sidebar = [
   },
   {
     text: '中间件',
+    collapsed: true,
     items: [
       {
         text: 'RocketMQ',
+        collapsed: true,
         items: [
           { text: 'RocketMQ运维总览', link: '/rocketmq-overview' },
           { text: '① 集群部署3A3S', link: '/rocketmq-cluster' },
@@ -163,6 +178,7 @@ const sidebar = [
       },
       {
         text: 'TongWeb',
+        collapsed: true,
         items: [
           { text: '① 集群部署实战', link: '/tongweb-cluster' },
           { text: '② 业务对接规范', link: '/tongweb-business' },
@@ -175,6 +191,7 @@ const sidebar = [
       },
       {
         text: 'TongLink/Q',
+        collapsed: true,
         items: [
           { text: '① 集群部署实战', link: '/tonglinkq-cluster' },
           { text: '② 业务对接规范', link: '/tonglinkq-business' },
@@ -187,6 +204,7 @@ const sidebar = [
       },
       {
         text: 'Kafka',
+        collapsed: true,
         items: [
           { text: '① KRaft 集群部署', link: '/kafka-cluster' },
           { text: '② 业务对接规范', link: '/kafka-business' },
@@ -199,6 +217,7 @@ const sidebar = [
       },
       {
         text: 'Elasticsearch',
+        collapsed: true,
         items: [
           { text: '① 集群部署', link: '/elasticsearch-cluster' },
           { text: '② 业务对接', link: '/elasticsearch-business' },
@@ -211,6 +230,7 @@ const sidebar = [
       },
       {
         text: 'IBM MQ 9.3',
+        collapsed: true,
         items: [
           { text: '① 理论概念与核心架构', link: '/ibmmq-concepts' },
           { text: '② 安装部署实战', link: '/ibmmq-deployment' },
@@ -224,9 +244,11 @@ const sidebar = [
   },
   {
     text: '数据库',
+    collapsed: true,
     items: [
       {
         text: 'MySQL',
+        collapsed: true,
         items: [
           { text: '① 主从部署与高可用', link: '/mysql-cluster' },
           { text: '② 业务对接规范', link: '/mysql-business' },
@@ -244,6 +266,7 @@ const sidebar = [
       },
       {
         text: 'PostgreSQL',
+        collapsed: true,
         items: [
           { text: '① 集群部署与高可用选型', link: '/postgresql-cluster' },
           { text: '② 业务对接规范', link: '/postgresql-business' },
@@ -253,6 +276,7 @@ const sidebar = [
       },
       {
         text: 'Redis',
+        collapsed: true,
         items: [
           { text: '① 高可用部署选型', link: '/redis-cluster' },
           { text: '② 业务对接规范', link: '/redis-business' },
@@ -270,6 +294,7 @@ const sidebar = [
       },
       {
         text: '达梦 DM8',
+        collapsed: true,
         items: [
           { text: '① 集群部署与高可用架构', link: '/dameng-cluster' },
           { text: '② 业务对接规范', link: '/dameng-business' },
@@ -285,6 +310,7 @@ const sidebar = [
       },
       {
         text: 'GoldenDB',
+        collapsed: true,
         items: [
           { text: '① 集群部署与架构', link: '/goldendb-cluster' },
           { text: '② 业务对接规范', link: '/goldendb-business' },
@@ -300,6 +326,7 @@ const sidebar = [
       },
       {
         text: 'GaussDB',
+        collapsed: true,
         items: [
           { text: '① 集群部署与架构', link: '/gaussdb-cluster' },
           { text: '② 业务对接规范', link: '/gaussdb-business' },
