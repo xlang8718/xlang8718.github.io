@@ -4,7 +4,7 @@
 >
 > 参考：[High Availability](https://www.postgresql.org/docs/current/high-availability.html) · [Log-Shipping Standby Servers](https://www.postgresql.org/docs/current/warm-standby.html) · [Routine Vacuuming](https://www.postgresql.org/docs/current/routine-vacuuming.html) · [Write Ahead Log 配置](https://www.postgresql.org/docs/current/runtime-config-wal.html)
 >
-> 相关阅读：[① 集群部署与高可用选型](/postgresql-cluster) · [② 业务对接规范](/postgresql-business) · [③ 日常操作速查](/postgresql-daily-ops) · [④ 监控告警建设](/postgresql-alerting) · [⑥ 性能调优指南](/postgresql-tuning) · ⑦ 巡检工作清单（整理中）
+> 相关阅读：[① 集群部署与高可用选型](/postgresql-cluster) · [② 业务对接规范](/postgresql-business) · [③ 日常操作速查](/postgresql-daily-ops) · [④ 监控告警建设](/postgresql-alerting) · [⑥ 性能调优指南](/postgresql-tuning) · [⑦ 巡检工作清单](/postgresql-inspection)
 
 ---
 

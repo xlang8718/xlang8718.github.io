@@ -29,7 +29,7 @@ features:
     details: Kubernetes / OpenStack / OpenShift。
   - icon: 🐬
     title: 数据库
-    details: MySQL / Redis / PostgreSQL / 达梦DM8 / GoldenDB / GaussDB。
+    details: MySQL / Redis / PostgreSQL / MongoDB / 达梦DM8 / GoldenDB / GaussDB。
   - icon: 📊
     title: 中间件 & 生命周期
     details: RocketMQ / TongWeb / TongLink/Q / Kafka / Elasticsearch 。

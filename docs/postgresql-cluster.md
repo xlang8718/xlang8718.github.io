@@ -4,7 +4,7 @@
 >
 > 参考：[High Availability, Load Balancing, and Replication](https://www.postgresql.org/docs/current/high-availability.html) · [Log-Shipping Standby Servers](https://www.postgresql.org/docs/current/warm-standby.html) · [pg_basebackup](https://www.postgresql.org/docs/current/app-pgbasebackup.html) · [Versioning Policy](https://www.postgresql.org/support/versioning/)
 >
-> 相关阅读：[② 业务对接规范](/postgresql-business) · [③ 日常操作速查](/postgresql-daily-ops) · [④ 监控告警建设](/postgresql-alerting) · [⑤ 故障处理手册](/postgresql-troubleshooting) · [⑥ 性能调优指南](/postgresql-tuning) · ⑦ 巡检工作清单（整理中）
+> 相关阅读：[② 业务对接规范](/postgresql-business) · [③ 日常操作速查](/postgresql-daily-ops) · [④ 监控告警建设](/postgresql-alerting) · [⑤ 故障处理手册](/postgresql-troubleshooting) · [⑥ 性能调优指南](/postgresql-tuning) · [⑦ 巡检工作清单](/postgresql-inspection)
 
 ---
 

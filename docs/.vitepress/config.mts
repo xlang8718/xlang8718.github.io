@@ -273,7 +273,15 @@ const sidebar = [
           { text: '③ 日常操作速查', link: '/postgresql-daily-ops' },
           { text: '④ 监控告警建设', link: '/postgresql-alerting' },
           { text: '⑤ 故障处理手册', link: '/postgresql-troubleshooting' },
-          { text: '⑥ 性能调优指南', link: '/postgresql-tuning' }
+          { text: '⑥ 性能调优指南', link: '/postgresql-tuning' },
+          { text: '⑦ 巡检工作清单', link: '/postgresql-inspection' }
+        ]
+      },
+      {
+        text: 'MongoDB',
+        collapsed: true,
+        items: [
+          { text: '① 集群部署与高可用选型', link: '/mongodb-cluster' }
         ]
       },
       {

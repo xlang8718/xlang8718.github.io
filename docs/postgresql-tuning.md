@@ -4,7 +4,7 @@
 >
 > 参考：[Resource Consumption](https://www.postgresql.org/docs/current/runtime-config-resource.html) · [Write Ahead Log](https://www.postgresql.org/docs/current/runtime-config-wal.html) · [Query Planning](https://www.postgresql.org/docs/current/runtime-config-query.html) · [Routine Vacuuming](https://www.postgresql.org/docs/current/routine-vacuuming.html)
 >
-> 相关阅读：[① 集群部署与高可用选型](/postgresql-cluster) · [② 业务对接规范](/postgresql-business) · [③ 日常操作速查](/postgresql-daily-ops) · [④ 监控告警建设](/postgresql-alerting) · [⑤ 故障处理手册](/postgresql-troubleshooting) · ⑦ 巡检工作清单（整理中）
+> 相关阅读：[① 集群部署与高可用选型](/postgresql-cluster) · [② 业务对接规范](/postgresql-business) · [③ 日常操作速查](/postgresql-daily-ops) · [④ 监控告警建设](/postgresql-alerting) · [⑤ 故障处理手册](/postgresql-troubleshooting) · [⑦ 巡检工作清单](/postgresql-inspection)
 
 ---
 

@@ -4,7 +4,7 @@
 >
 > 参考：[Client Authentication](https://www.postgresql.org/docs/current/client-authentication.html) · [Database Roles and Privileges](https://www.postgresql.org/docs/current/ddl-priv.html) · [Transaction Isolation](https://www.postgresql.org/docs/current/transaction-iso.html) · [libpq connection strings](https://www.postgresql.org/docs/current/libpq-connect.html)
 >
-> 相关阅读：[① 集群部署与高可用选型](/postgresql-cluster) · [③ 日常操作速查](/postgresql-daily-ops) · [④ 监控告警建设](/postgresql-alerting) · [⑤ 故障处理手册](/postgresql-troubleshooting) · [⑥ 性能调优指南](/postgresql-tuning) · ⑦ 巡检工作清单（整理中）
+> 相关阅读：[① 集群部署与高可用选型](/postgresql-cluster) · [③ 日常操作速查](/postgresql-daily-ops) · [④ 监控告警建设](/postgresql-alerting) · [⑤ 故障处理手册](/postgresql-troubleshooting) · [⑥ 性能调优指南](/postgresql-tuning) · [⑦ 巡检工作清单](/postgresql-inspection)
 
 ---
 
