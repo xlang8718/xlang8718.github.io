@@ -4,7 +4,7 @@
 >
 > 参考：[Replication and Replica Set Fundamentals](https://www.mongodb.com/docs/manual/replication/) · [Replica Set Members](https://www.mongodb.com/docs/manual/core/replica-set-members/) · [Sharding Introduction](https://www.mongodb.com/docs/manual/sharding/) · [Write Concern](https://www.mongodb.com/docs/manual/reference/write-concern/) · [mongod Configuration Options](https://www.mongodb.com/docs/manual/reference/configuration-options/)
 >
-> 系列后续篇目（整理中）：② 业务对接规范 · ③ 日常操作速查 · ④ 监控告警建设 · ⑤ 故障处理手册 · ⑥ 性能调优指南 · ⑦ 巡检工作清单
+> 相关阅读：[② 业务对接规范](/mongodb-business) · [③ 日常操作速查](/mongodb-daily-ops) · ④ 监控告警建设 · ⑤ 故障处理手册 · ⑥ 性能调优指南 · ⑦ 巡检工作清单（④~⑦ 尚在整理，先以纯文本列出）
 
 ---
 
@@ -220,6 +220,6 @@ mongosh "mongodb://<mongo1-host>:27017" --eval 'rs.status().writeMajorityCount'
 - 本文命令、配置项、成员上限、端口、默认值与版本边界均依据 mongodb.com 官方文档（Replication / Replica Set Members / Sharding / Write Concern / mongod configuration），**具体取值以随版本官方手册为准**。
 - 示例主机名 `<mongo1-host>` 等、用户名、路径、副本集名均为**占位符**，不含真实信息；无真实公网 IP、邮箱、口令或主机名。
 - 社区版/企业版/Atlas 的功能差异、最新支持版本与弃用项（如 8.0 起 LDAP 弃用、6.1 起 journaling 开关移除）以随版本官方 Release Notes 为准。
-- 后续篇目将按 ①~⑦ 生命周期展开，传递写关注/读偏好、索引、聚合、备份恢复、监控告警、故障处理、性能调优与巡检。
+- 本系列按 ①~⑦ 生命周期展开；② 业务对接规范、③ 日常操作速查已完成，④~⑦ 尚在整理。
 
 ---

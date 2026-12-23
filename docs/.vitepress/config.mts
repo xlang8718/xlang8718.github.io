@@ -281,7 +281,9 @@ const sidebar = [
         text: 'MongoDB',
         collapsed: true,
         items: [
-          { text: '① 集群部署与高可用选型', link: '/mongodb-cluster' }
+          { text: '① 集群部署与高可用选型', link: '/mongodb-cluster' },
+          { text: '② 业务对接规范', link: '/mongodb-business' },
+          { text: '③ 日常操作速查', link: '/mongodb-daily-ops' }
         ]
       },
       {
