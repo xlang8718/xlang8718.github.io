@@ -283,7 +283,9 @@ const sidebar = [
         items: [
           { text: '① 集群部署与高可用选型', link: '/mongodb-cluster' },
           { text: '② 业务对接规范', link: '/mongodb-business' },
-          { text: '③ 日常操作速查', link: '/mongodb-daily-ops' }
+          { text: '③ 日常操作速查', link: '/mongodb-daily-ops' },
+          { text: '④ 监控告警建设', link: '/mongodb-alerting' },
+          { text: '⑤ 故障处理手册', link: '/mongodb-troubleshooting' }
         ]
       },
       {

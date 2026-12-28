@@ -4,7 +4,7 @@
 >
 > 参考：[MongoDB Shell](https://www.mongodb.com/docs/mongodb-shell/) · [CRUD Operations](https://www.mongodb.com/docs/manual/crud/) · [Indexes](https://www.mongodb.com/docs/manual/indexes/) · [db.currentOp / $currentOp](https://www.mongodb.com/docs/manual/reference/method/db.currentOp/) · [Back Up and Restore with MongoDB Tools](https://www.mongodb.com/docs/manual/tutorial/backup-and-restore-tools/)
 >
-> 相关阅读：[① 集群部署与高可用选型](/mongodb-cluster) · [② 业务对接规范](/mongodb-business) · ④ 监控告警建设 · ⑤ 故障处理手册 · ⑥ 性能调优指南 · ⑦ 巡检工作清单（④~⑦ 尚在整理，先以纯文本列出）
+> 相关阅读：[① 集群部署与高可用选型](/mongodb-cluster) · [② 业务对接规范](/mongodb-business) · [④ 监控告警建设](/mongodb-alerting) · [⑤ 故障处理手册](/mongodb-troubleshooting) · ⑥ 性能调优指南 · ⑦ 巡检工作清单（⑥⑦ 尚在整理，先以纯文本列出）
 
 ---
 
@@ -267,4 +267,4 @@ rs.conf().members.map(m => ({ host: m.host, priority: m.priority, hidden: m.hidd
 - 官方文档：mongodb.com 的 *MongoDB Shell (mongosh) / CRUD Operations / Indexes / db.currentOp 与 $currentOp / mongostat / Back Up and Restore with MongoDB Tools / MongoDB Limits and Thresholds*（访问日期：2026-12-23）。
 - 所有命令、参数、角色名、上限值与版本边界**以随版本官方手册为准**；`currentOp` 命令自 6.2 起废弃、推荐 `$currentOp` 聚合阶段，具体以对应版本文档核对。
 - 示例主机名、库名、集合名、账号与路径均为**占位符**；敏感值建议使用受权限保护的配置文件或交互输入，不含真实公网 IP、邮箱、手机号、主机名或明文口令。
-- 本系列 ④~⑦ 尚在整理，相关条目先以纯文本列出，待对应文章生成后再补为站内链接。
+- 本系列 ⑥⑦ 尚在整理，相关条目先以纯文本列出，待对应文章生成后再补为站内链接。
