@@ -4,7 +4,7 @@
 >
 > 参考：[Monitoring a Self-Managed MongoDB Deployment](https://www.mongodb.com/docs/manual/administration/monitoring/) · [serverStatus](https://www.mongodb.com/docs/manual/reference/command/serverStatus/) · [Replica Set Oplog](https://www.mongodb.com/docs/manual/core/replica-set-oplog/) · [db.setProfilingLevel()](https://www.mongodb.com/docs/manual/reference/method/db.setProfilingLevel/) · [Full Time Diagnostic Data Capture](https://www.mongodb.com/docs/manual/administration/full-time-diagnostic-data-capture/)
 >
-> 相关阅读：[① 集群部署与高可用选型](/mongodb-cluster) · [② 业务对接规范](/mongodb-business) · [③ 日常操作速查](/mongodb-daily-ops) · [⑤ 故障处理手册](/mongodb-troubleshooting) · ⑥ 性能调优指南 · ⑦ 巡检工作清单（⑥⑦ 尚在整理，先以纯文本列出）
+> 相关阅读：[① 集群部署与高可用选型](/mongodb-cluster) · [② 业务对接规范](/mongodb-business) · [③ 日常操作速查](/mongodb-daily-ops) · [⑤ 故障处理手册](/mongodb-troubleshooting) · [⑥ 性能调优指南](/mongodb-tuning) · [⑦ 巡检工作清单](/mongodb-inspection)
 
 ---
 
@@ -328,4 +328,4 @@ sh.isBalancerRunning()    // balancer 当前是否正在迁移
 - 官方文档：mongodb.com 的 *Monitoring a Self-Managed MongoDB Deployment / serverStatus / db.setProfilingLevel() / Rotate Log Files / Replica Set Oplog / replSetResizeOplog / Troubleshoot Replica Sets / Manage Sharded Cluster Balancer / Full Time Diagnostic Data Capture*（访问日期：2026-12-28）。
 - 所有字段名、默认值、内置角色、版本边界（如 `connections.rejected` 6.3、`locks.DDL*` 7.1、`slowinprogms` 8.3、FTDC 上限 8.3 变更、7.0 balancer 与 AutoMerger）**以随版本官方手册为准**；社区 Exporter 指标名以对应 Exporter 版本文档为准。
 - 文中主机、域名、账号、路径均为**占位符或文档示例**（`example.com`），不含真实公网 IP、邮箱、手机号、主机名或明文口令。
-- 告警阈值为建议起点，需结合现场基线调整；本系列 ⑥⑦ 尚在整理，相关条目先以纯文本列出，待对应文章生成后再补为站内链接。
+- 告警阈值为建议起点，需结合现场基线调整；本系列 ①~⑦ 已全部收官，相关条目均为站内链接。

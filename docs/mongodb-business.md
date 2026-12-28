@@ -4,7 +4,7 @@
 >
 > 参考：[Authentication](https://www.mongodb.com/docs/manual/core/authentication/) · [Role-Based Access Control](https://www.mongodb.com/docs/manual/core/authorization/) · [Connection Strings](https://www.mongodb.com/docs/manual/reference/connection-string/) · [Read Preference](https://www.mongodb.com/docs/manual/core/read-preference/) · [Transactions](https://www.mongodb.com/docs/manual/core/transactions/)
 >
-> 相关阅读：[① 集群部署与高可用选型](/mongodb-cluster) · [③ 日常操作速查](/mongodb-daily-ops) · [④ 监控告警建设](/mongodb-alerting) · [⑤ 故障处理手册](/mongodb-troubleshooting) · ⑥ 性能调优指南 · ⑦ 巡检工作清单（⑥⑦ 尚在整理，先以纯文本列出）
+> 相关阅读：[① 集群部署与高可用选型](/mongodb-cluster) · [③ 日常操作速查](/mongodb-daily-ops) · [④ 监控告警建设](/mongodb-alerting) · [⑤ 故障处理手册](/mongodb-troubleshooting) · [⑥ 性能调优指南](/mongodb-tuning) · [⑦ 巡检工作清单](/mongodb-inspection)
 
 ---
 
@@ -275,4 +275,4 @@ try {
 - 官方文档：mongodb.com 的 *Authentication / Role-Based Access Control / Built-In Roles / Connection Strings / Write Concern / Read Preference / Read Concern / CRUD / Documents / Indexes / Transactions / MongoDB Limits and Thresholds*（访问日期：2026-12-23）。
 - 所有角色名、参数名、默认值、版本边界、限制值与语义**以随版本官方手册为准**；社区版/企业版/Atlas 差异以对应版本官方 Release Notes 核对。
 - 示例主机名 `<mongo1-host>`、库名、用户名、路径与口令均为**占位符**，不含真实公网 IP、邮箱、手机号、主机名或明文凭据。
-- 本系列 ⑥⑦ 尚在整理，相关条目先以纯文本列出，待对应文章生成后再补为站内链接。
+- 本系列 ①~⑦ 已全部收官，相关条目均为站内链接。

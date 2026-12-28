@@ -285,7 +285,9 @@ const sidebar = [
           { text: '② 业务对接规范', link: '/mongodb-business' },
           { text: '③ 日常操作速查', link: '/mongodb-daily-ops' },
           { text: '④ 监控告警建设', link: '/mongodb-alerting' },
-          { text: '⑤ 故障处理手册', link: '/mongodb-troubleshooting' }
+          { text: '⑤ 故障处理手册', link: '/mongodb-troubleshooting' },
+          { text: '⑥ 性能调优指南', link: '/mongodb-tuning' },
+          { text: '⑦ 巡检工作清单', link: '/mongodb-inspection' }
         ]
       },
       {

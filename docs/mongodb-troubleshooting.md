@@ -4,7 +4,7 @@
 >
 > 参考：[Troubleshoot Replica Sets](https://www.mongodb.com/docs/manual/tutorial/troubleshoot-replica-sets/) · [Resync a Member of a Self-Managed Replica Set](https://www.mongodb.com/docs/manual/tutorial/resync-replica-set-member/) · [Replica Set Oplog](https://www.mongodb.com/docs/manual/core/replica-set-oplog/) · [serverStatus](https://www.mongodb.com/docs/manual/reference/command/serverStatus/) · [Error Codes](https://www.mongodb.com/docs/manual/reference/error-codes/)
 >
-> 相关阅读：[① 集群部署与高可用选型](/mongodb-cluster) · [② 业务对接规范](/mongodb-business) · [③ 日常操作速查](/mongodb-daily-ops) · [④ 监控告警建设](/mongodb-alerting) · ⑥ 性能调优指南 · ⑦ 巡检工作清单（⑥⑦ 尚在整理，先以纯文本列出）
+> 相关阅读：[① 集群部署与高可用选型](/mongodb-cluster) · [② 业务对接规范](/mongodb-business) · [③ 日常操作速查](/mongodb-daily-ops) · [④ 监控告警建设](/mongodb-alerting) · [⑥ 性能调优指南](/mongodb-tuning) · [⑦ 巡检工作清单](/mongodb-inspection)
 
 ---
 
@@ -302,4 +302,4 @@ db.adminCommand({ connPoolStats: 1 })   // mongos 连接池与副本集监控概
 - 官方文档：mongodb.com 的 *Troubleshoot Replica Sets / Resync a Member of a Self-Managed Replica Set / Replica Set Oplog / replSetResizeOplog / Monitoring a Self-Managed MongoDB Deployment / serverStatus / db.currentOp 与 $currentOp / Error Codes / Manage Sharded Cluster Balancer / Rotate Log Files*（访问日期：2026-12-28）。
 - 所有命令、参数、错误码、状态名与版本边界（如 5.0 起禁止手工写 oplog、8.0 直连 shard 限制、错误码语义）**以随版本官方手册为准**；故障处置以官方路径为先，社区经验方案须评估风险后使用。
 - 文中主机、域名、账号、集合名与路径均为**占位符或文档示例**（`example.com`），不含真实公网 IP、邮箱、手机号、主机名或明文口令。
-- 本系列 ⑥⑦ 尚在整理，相关条目先以纯文本列出，待对应文章生成后再补为站内链接。
+- 本系列 ①~⑦ 已全部收官，相关条目均为站内链接。
