@@ -153,7 +153,9 @@ const sidebar = [
           { text: '专项：SCC 拒绝任意 UID', link: '/openshift-fault-scc-uid' },
           { text: '专项：坏 Route 拖垮 Router', link: '/openshift-fault-router-reload' },
           { text: '专项：Geneve 大包不通（6081/MTU）', link: '/openshift-fault-ovn-geneve-mtu' },
-          { text: '专项：默认 Ingress 证书过期与分片失配', link: '/openshift-fault-ingress-cert-sharding' }
+          { text: '专项：默认 Ingress 证书过期与分片失配', link: '/openshift-fault-ingress-cert-sharding' },
+          { text: '专项：EgressIP 网关故障转移失败', link: '/openshift-fault-egressip-gateway-ha' },
+          { text: '专项：PVC 挂载失败与 RWO Multi-Attach', link: '/openshift-fault-pvc-mount' }
         ]
       }
     ]
