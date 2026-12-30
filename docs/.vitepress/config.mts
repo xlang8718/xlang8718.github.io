@@ -155,7 +155,9 @@ const sidebar = [
           { text: '专项：Geneve 大包不通（6081/MTU）', link: '/openshift-fault-ovn-geneve-mtu' },
           { text: '专项：默认 Ingress 证书过期与分片失配', link: '/openshift-fault-ingress-cert-sharding' },
           { text: '专项：EgressIP 网关故障转移失败', link: '/openshift-fault-egressip-gateway-ha' },
-          { text: '专项：PVC 挂载失败与 RWO Multi-Attach', link: '/openshift-fault-pvc-mount' }
+          { text: '专项：PVC 挂载失败与 RWO Multi-Attach', link: '/openshift-fault-pvc-mount' },
+          { text: '专项：外部流量策略与源 IP 丢失', link: '/openshift-fault-external-traffic-policy' },
+          { text: '专项：虚拟化实时迁移失败与 virt-launcher 卡住', link: '/openshift-fault-virtualization-live-migration' }
         ]
       }
     ]
