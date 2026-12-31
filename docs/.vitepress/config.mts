@@ -216,7 +216,8 @@ const sidebar = [
           { text: '④ 监控告警建设', link: '/kafka-alerting' },
           { text: '⑤ 故障处理手册', link: '/kafka-troubleshooting' },
           { text: '⑥ 性能调优指南', link: '/kafka-tuning' },
-          { text: '⑦ 巡检工作清单', link: '/kafka-inspection' }
+          { text: '⑦ 巡检工作清单', link: '/kafka-inspection' },
+          { text: '专题：Kafka Streams 与 exactly-once 语义', link: '/kafka-streams-exactly-once' }
         ]
       },
       {
@@ -265,7 +266,8 @@ const sidebar = [
           { text: '专项：隐式转换致索引失效', link: '/mysql-fault-implicit-cast' },
           { text: '专项：主从静默漂移', link: '/mysql-fault-replica-drift' },
           { text: '专项：连接数打满与管理端口', link: '/mysql-fault-conn-exhausted' },
-          { text: '专项：RR 间隙锁与死锁', link: '/mysql-fault-gap-lock-deadlock' }
+          { text: '专项：RR 间隙锁与死锁', link: '/mysql-fault-gap-lock-deadlock' },
+          { text: '专题：InnoDB Cluster 与 MySQL Router 高可用', link: '/mysql-innodb-cluster' }
         ]
       },
       {
