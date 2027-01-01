@@ -267,7 +267,8 @@ const sidebar = [
           { text: '专项：主从静默漂移', link: '/mysql-fault-replica-drift' },
           { text: '专项：连接数打满与管理端口', link: '/mysql-fault-conn-exhausted' },
           { text: '专项：RR 间隙锁与死锁', link: '/mysql-fault-gap-lock-deadlock' },
-          { text: '专题：InnoDB Cluster 与 MySQL Router 高可用', link: '/mysql-innodb-cluster' }
+          { text: '专题：InnoDB Cluster 与 MySQL Router 高可用', link: '/mysql-innodb-cluster' },
+          { text: '专题：MySQL 分区表设计与运维实战', link: '/mysql-partitioning' }
         ]
       },
       {
@@ -311,7 +312,8 @@ const sidebar = [
           { text: '专项：大 Key 阻塞', link: '/redis-fault-bigkey-block' },
           { text: '专项：Sentinel 脑裂丢数据', link: '/redis-fault-splitbrain' },
           { text: '专项：复制积压与全量同步风暴', link: '/redis-fault-repl-backlog' },
-          { text: '专项：热 Key 打爆单分片', link: '/redis-fault-hotkey-lfu' }
+          { text: '专项：热 Key 打爆单分片', link: '/redis-fault-hotkey-lfu' },
+          { text: '专题：Redis Stack 演进与 Redis 8 内置模块实战', link: '/redis-stack-modules' }
         ]
       },
       {
