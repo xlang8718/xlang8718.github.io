@@ -203,7 +203,8 @@ const sidebar = [
           { text: '④ 监控告警建设', link: '/tonglinkq-alerting' },
           { text: '⑤ 故障处理手册', link: '/tonglinkq-troubleshooting' },
           { text: '⑥ 性能调优指南', link: '/tonglinkq-tuning' },
-          { text: '⑦ 巡检工作清单', link: '/tonglinkq-inspection' }
+          { text: '⑦ 巡检工作清单', link: '/tonglinkq-inspection' },
+          { text: '专题：Q-D / Q-CN 分布式版部署与高可用', link: '/tonglinkq-distributed-deployment' }
         ]
       },
       {
@@ -217,7 +218,8 @@ const sidebar = [
           { text: '⑤ 故障处理手册', link: '/kafka-troubleshooting' },
           { text: '⑥ 性能调优指南', link: '/kafka-tuning' },
           { text: '⑦ 巡检工作清单', link: '/kafka-inspection' },
-          { text: '专题：Kafka Streams 与 exactly-once 语义', link: '/kafka-streams-exactly-once' }
+          { text: '专题：Kafka Streams 与 exactly-once 语义', link: '/kafka-streams-exactly-once' },
+          { text: '专项：ISR 收缩与磁盘写满连锁故障', link: '/kafka-fault-isr-disk' }
         ]
       },
       {
